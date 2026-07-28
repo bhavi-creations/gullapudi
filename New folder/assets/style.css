@@ -1,0 +1,3015 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --index-bg-dark: #121614;
+    --index-navbar-bg: #f8f9fa;
+    --index-primary-green: #0f2d22;
+    --index-gold-accent: #c5a059;
+    --index-text-muted: #a0a5a2;
+    --index-white: #ffffff;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--index-bg-dark);
+    color: var(--index-white);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Base Wrapper */
+.index_section_hero_wrapper {
+    position: relative;
+    background: linear-gradient(135deg, #121714 0%, #0d100e 100%);
+    padding-bottom: 50px;
+    min-height: 100vh;
+}
+
+/* Top Announcement Bar */
+.index_section_top_bar {
+    background-color: #05251c;
+    /* background-color: #090c0a;#05251c */
+    padding: 8px 30px;
+    font-size: 15px;
+    color: white;
+    /* color: var(--index-text-muted); */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.index_section_social_icons a {
+    color: var(--index-white);
+    background: rgba(255, 255, 255, 0.1);
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.index_section_social_icons a:hover {
+    background: var(--index-gold-accent);
+    color: #000;
+}
+
+/* Floating Navbar */
+.index_section_navbar {
+    background: var(--index-navbar-bg);
+    border-radius: 40px;
+    margin-top: 15px;
+    padding: 10px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.index_section_brand_title {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--index-primary-green);
+    letter-spacing: 1px;
+    display: block;
+    line-height: 1;
+}
+
+.index_section_brand_subtitle {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: #666;
+    display: block;
+    margin-top: 3px;
+}
+
+.index_section_logo_icon {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--index-primary-green);
+    border-right: 2px solid var(--index-gold-accent);
+    padding-right: 8px;
+}
+
+.index_section_navbar .nav-link {
+    color: #222 !important;
+    font-weight: 500;
+    font-size: 14px;
+    padding: 0 12px !important;
+}
+
+.index_section_navbar .nav-link.active {
+    color: var(--index-gold-accent) !important;
+    border-bottom: 2px solid var(--index-gold-accent);
+}
+
+.index_section_search_btn {
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    color: #333;
+}
+
+.index_section_quote_btn {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    padding: 8px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.index_section_whatsapp_btn {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+/* Hero Section Inner */
+.index_section_hero_body {
+    padding-top: 60px;
+    padding-bottom: 80px;
+    position: relative;
+}
+
+.index_section_hero_text_box,
+.index_section_image_wrapper img {
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.index_section_hero_wrapper.hero-slide-active .index_section_main_heading,
+.index_section_hero_wrapper.hero-slide-active .index_section_description,
+.index_section_hero_wrapper.hero-slide-active .index_section_sub_tag {
+    animation: heroFadeUp 0.45s ease;
+}
+
+/* Left Content */
+.index_section_hero_left {
+    position: relative;
+    padding-left: 50px;
+}
+
+/* Vertical Counter */
+.index_section_slider_counter {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--index-text-muted);
+}
+
+.index_section_slider_counter span.active {
+    color: var(--index-gold-accent);
+    font-weight: bold;
+}
+
+.index_section_slider_counter .line {
+    width: 1px;
+    height: 30px;
+    background: var(--index-gold-accent);
+}
+
+.index_section_sub_tag {
+    color: var(--index-gold-accent);
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.index_section_main_heading {
+    font-family: 'Cinzel', serif;
+    font-size: 52px;
+    line-height: 1.15;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.index_section_description {
+    color: var(--index-text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.index_section_primary_btn {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid var(--index-primary-green);
+}
+
+.index_section_secondary_btn {
+    background-color: transparent;
+    color: var(--index-white);
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid var(--index-gold-accent);
+}
+
+/* Trust Badges */
+.index_section_badge_item i {
+    color: var(--index-gold-accent);
+    font-size: 20px;
+}
+
+.index_section_badge_item strong {
+    display: block;
+    font-size: 12px;
+    color: #fff;
+}
+
+.index_section_badge_item span {
+    display: block;
+    font-size: 10px;
+    color: var(--index-text-muted);
+}
+
+/* Right Section Image Frame */
+.index_section_image_wrapper img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Bottom Stats Floating Card */
+.index_section_stats_container {
+    margin-top: -20px;
+    position: relative;
+    z-index: 10;
+}
+
+.index_section_stats_card {
+    background: var(--index-navbar-bg);
+    border-radius: 35px;
+    padding: 25px 50px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    color: #111;
+}
+
+.index_section_stat_icon {
+    font-size: 28px;
+    color: var(--index-gold-accent);
+    border: 1px solid var(--index-gold-accent);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.index_section_stat_item h3 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 28px;
+    margin: 0;
+    line-height: 1;
+}
+
+.index_section_stat_item p {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+    margin-top: 3px;
+}
+
+.index_section_stat_divider {
+    width: 1px;
+    height: 40px;
+    background-color: #ddd;
+}
+
+/* Mobile Responsive Fixes */
+@media (max-width: 991px) {
+    .index_section_hero_left {
+        padding-left: 20px;
+        margin-bottom: 40px;
+    }
+
+    .index_section_main_heading {
+        font-size: 36px;
+    }
+
+    .index_section_stats_card {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        border-radius: 20px;
+    }
+
+    .index_section_stat_divider {
+        display: none;
+    }
+
+    .index_section_slider_counter {
+        display: none;
+    }
+}
+
+
+/* index third section   */
+/* Section Background */
+.index_third_section {
+    background-color: #faf8f5;
+}
+
+/* Titles and Subtitles Styling */
+.index_third_section_subtitle {
+    color: #bfa15f;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+.index_third_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.2rem;
+}
+
+/* Decorative Divider */
+.index_third_section_divider {
+    width: 120px;
+    height: 1px;
+    background-color: #cbb279;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.index_third_section_diamond {
+    background-color: #faf8f5;
+    color: #cbb279;
+    padding: 0 6px;
+    font-size: 0.8rem;
+}
+
+/* Card Styling */
+.index_third_section_card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.index_third_section_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Image & Badge Wrapper */
+.index_third_section_img_box {
+    height: 200px;
+    overflow: hidden;
+}
+
+.index_third_section_img_box img.card-img-top {
+    height: 100%;
+    width: 100%;
+    border-top-left-radius: 0.8rem;
+    border-top-right-radius: 0.8rem;
+}
+
+/* Green Circular Logo Badge */
+.index_third_section_badge_icon {
+    width: 42px;
+    height: 42px;
+    background-color: #0d382c;
+    /* Dark Green */
+    border: 2px solid #ffffff;
+    bottom: -21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+
+/* Typography Inside Card */
+.index_third_section_card_title {
+    color: #212529;
+    font-size: 0.9rem !important;
+    margin-top: 5px;
+}
+
+.index_third_section_link {
+    color: #212529;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.2s ease;
+}
+
+.index_third_section_card:hover .index_third_section_link {
+    color: #bfa15f;
+}
+
+/* 
+  Breakpoint Rule:
+  Large Devices & above (≥ 992px): 8 cards single row (width: 12.5%)
+  Desktop (768px - 991px): 3 cards per row (col-md-4)
+  Tablet (576px - 767px): 2 cards per row (col-sm-6)
+  Mobile (< 576px): 1 card per row (col-12)
+*/
+@media (min-width: 1300px) {
+    .col-lg-custom {
+        flex: 0 0 auto;
+        width: 12.5%;
+        /* 100% / 8 = 12.5% */
+    }
+}
+
+/* 4 or 5  section stylings  */
+/* Background & Global Font Tweaks */
+.index_fourth_section {
+    background-color: #faf8f5;
+}
+
+/* Image Wrapper */
+.index_fourth_section_img_wrapper {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.index_fourth_section_img_wrapper img {
+    min-height: 380px;
+}
+
+/* Content Styling */
+.index_fourth_section_subtitle {
+    color: #bfa15f;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+}
+
+.index_fourth_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.1rem;
+    line-height: 1.3;
+}
+
+.index_fourth_section_desc {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Checklist Icon Styling */
+.index_fourth_section_check_icon {
+    width: 20px;
+    height: 20px;
+    background-color: #0d382c;
+    /* Dark Green */
+    color: #ffffff;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+}
+
+.index_fourth_section_checklist li {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #2b2b2b;
+}
+
+/* Button Styling */
+.index_fourth_section_btn {
+    background-color: #0d382c;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.index_fourth_section_btn:hover {
+    background-color: #07221b;
+    color: #ffffff;
+}
+
+/* Right Side Box Styling */
+.index_fourth_section_info_card {
+    background-color: #f6f0e6;
+    /* Soft Beige */
+}
+
+.index_fourth_section_card_icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+}
+
+/* ----------------------------------
+   FIFTH SECTION - WHY CHOOSE US
+---------------------------------- */
+.index_fifth_section_banner {
+    background-color: #0d382c;
+    /* Dark Green Banner */
+}
+
+/* Top Badge */
+.index_fifth_section_top_tag {
+    top: -12px;
+}
+
+.index_fifth_section_tag_text {
+    color: #bfa15f;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    background-color: #0d382c;
+    padding: 2px 16px;
+    border-radius: 12px;
+}
+
+/* Icons and Separators */
+.index_fifth_section_icon {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    filter: brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(5deg);
+    /* Gold icon effect */
+}
+
+/* Vertical divider lines between columns on desktop */
+@media (min-width: 992px) {
+    .index_fifth_section_col:not(:last-child) {
+        border-right: 1px solid rgba(255, 255, 255, 0.15);
+    }
+}
+
+
+/* ----------------------------------
+   SIXTH SECTION - FEATURED PRODUCTS
+---------------------------------- */
+.index_six_section {
+    background-color: #faf8f5;
+    position: relative;
+}
+
+.index_six_section_subtitle {
+    color: #bfa15f;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.index_six_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.1rem;
+}
+
+/* Arrow Navigation Styling */
+.index_six_section_nav_btn {
+    width: 40px;
+    height: 40px;
+    background-color: #0d382c !important;
+    /* Dark Green */
+    color: #ffffff !important;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    opacity: 1 !important;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.index_six_section_nav_btn:hover {
+    background-color: #07221b !important;
+    transform: translateY(-50%) scale(1.05);
+}
+
+.index_six_section_prev_btn {
+    left: -5px;
+}
+
+.index_six_section_next_btn {
+    right: -5px;
+}
+
+/* Card Styling */
+.index_six_section_card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.index_six_section_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08) !important;
+}
+
+.index_six_section_img_box {
+    height: 160px;
+    overflow: hidden;
+}
+
+.index_six_section_img_box img {
+    width: 100%;
+    height: 100%;
+}
+
+.index_six_section_card_title {
+    font-size: 0.95rem;
+    color: #1a1a1a;
+}
+
+.index_six_section_card_desc {
+    font-size: 0.78rem;
+}
+
+.index_six_section_link {
+    color: #212529;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.index_six_section_card:hover .index_six_section_link {
+    color: #bfa15f;
+}
+
+/* ----------------------------------
+   RESPONSIVE BREAKPOINT (≥ 1200px)
+---------------------------------- */
+@media (min-width: 1200px) {
+    .col-xl-custom-5 {
+        flex: 0 0 auto;
+        width: 20%;
+        /* 5 columns = 100% / 5 */
+    }
+
+    .index_six_section_prev_btn {
+        left: -20px;
+    }
+
+    .index_six_section_next_btn {
+        right: -20px;
+    }
+}
+
+/* ----------------------------------
+   SEVENTH SECTION - OUR BRANDS
+---------------------------------- */
+.index_seven_section {
+    background-color: #121212;
+    /* Dark Background */
+}
+
+.index_seven_section_subtitle {
+    color: #bfa15f;
+    font-size: 0.78rem;
+    letter-spacing: 1.5px;
+}
+
+.index_seven_section_brand_card {
+    height: 65px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.index_seven_section_brand_card:hover {
+    transform: scale(1.03);
+}
+
+.index_seven_section_logo {
+    max-height: 40px;
+    max-width: 85%;
+    object-fit: contain;
+}
+
+/* ----------------------------------
+   RESPONSIVE GRID BREAKPOINTS
+---------------------------------- */
+/* Large Devices (≥ 992px) - 5 cards for Products & 9 cards for Brands */
+@media (min-width: 992px) {
+    .col-lg-custom-5 {
+        flex: 0 0 auto;
+        width: 20%;
+        /* 100% / 5 = 20% */
+    }
+
+    .col-lg-custom-9 {
+        flex: 0 0 auto;
+        width: 11.111%;
+        /* 100% / 9 = 11.111% */
+    }
+}
+
+
+/* ----------------------------------
+   EIGHTH SECTION - OUR PROJECTS
+---------------------------------- */
+.index_eight_section {
+    background-color: #faf8f5;
+}
+
+.index_eight_section_subtitle {
+    color: #bfa15f;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.index_eight_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.1rem;
+}
+
+.index_eight_section_view_all {
+    color: #1a1a1a;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.index_eight_section_view_all:hover {
+    color: #bfa15f;
+}
+
+/* Project Card Layout & Gradient Overlay */
+.index_eight_section_card {
+    height: 220px;
+    cursor: pointer;
+}
+
+.index_eight_section_card_overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.85) 100%);
+    transition: background 0.3s ease;
+}
+
+.index_eight_section_card:hover .index_eight_section_card_overlay {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 20%, rgba(0, 0, 0, 0.95) 100%);
+}
+
+.index_eight_section_tag {
+    color: #d1d1d1;
+    font-size: 0.72rem;
+}
+
+.index_eight_section_arrow {
+    color: #ffffff;
+    font-size: 1.1rem;
+    transition: transform 0.3s ease;
+}
+
+.index_eight_section_card:hover .index_eight_section_arrow {
+    transform: translateX(4px);
+}
+
+/* ----------------------------------
+   NINTH SECTION - TESTIMONIALS
+---------------------------------- */
+.index_nine_section {
+    background-color: #faf8f5;
+}
+
+.index_nine_section_subtitle {
+    color: #bfa15f;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.index_nine_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.1rem;
+}
+
+/* Side Navigation Arrows */
+.index_nine_section_nav_btn {
+    width: 40px;
+    height: 40px;
+    background-color: #0d382c !important;
+    /* Dark Green */
+    color: #ffffff !important;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    z-index: 10;
+    opacity: 1 !important;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.index_nine_section_nav_btn:hover {
+    background-color: #07221b !important;
+}
+
+.index_nine_section_prev_btn {
+    left: -5px;
+}
+
+.index_nine_section_next_btn {
+    right: -5px;
+}
+
+/* Video Card Styling */
+.index_nine_section_video_card {
+    min-height: 250px;
+}
+
+.index_nine_section_video_overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.index_nine_section_play_btn {
+    width: 48px;
+    height: 48px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.index_nine_section_play_btn .play_icon {
+    color: #ffffff;
+    font-size: 1rem;
+    margin-left: 2px;
+}
+
+.index_nine_section_video_card:hover .index_nine_section_play_btn {
+    transform: scale(1.1);
+}
+
+.index_nine_section_video_badge {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    font-size: 0.7rem;
+}
+
+/* Review Cards Styling */
+.index_nine_section_review_card {
+    border: 1px solid #f0eada;
+}
+
+.index_nine_section_stars {
+    letter-spacing: 2px;
+}
+
+.index_nine_section_google_icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.index_nine_section_text {
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.index_nine_section_avatar {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+}
+
+.index_nine_section_user_name {
+    font-size: 0.88rem;
+    color: #1a1a1a;
+}
+
+/* ----------------------------------
+   CUSTOM BREAKPOINTS (≥ 1200px)
+---------------------------------- */
+@media (min-width: 1200px) {
+    .col-lg-custom-5 {
+        flex: 0 0 auto;
+        width: 20%;
+        /* 5 columns layout for Section 8 */
+    }
+
+    .index_nine_section_prev_btn {
+        left: -15px;
+    }
+
+    .index_nine_section_next_btn {
+        right: -15px;
+    }
+}
+
+
+/* ----------------------------------
+   TENTH SECTION - BLOG & CTA
+---------------------------------- */
+.index_ten_section {
+    background-color: #faf8f5;
+}
+
+.index_ten_section_subtitle {
+    color: #bfa15f;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.index_ten_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.1rem;
+}
+
+.index_ten_section_view_all {
+    color: #1a1a1a;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.index_ten_section_view_all:hover {
+    color: #bfa15f;
+}
+
+/* Blog Card Styling */
+.index_ten_section_card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.index_ten_section_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08) !important;
+}
+
+.index_ten_section_img_box {
+    height: 120px;
+    overflow: hidden;
+}
+
+.index_ten_section_img_box img {
+    width: 100%;
+    height: 100%;
+}
+
+.index_ten_section_date {
+    font-size: 0.72rem;
+}
+
+.index_ten_section_card_title {
+    font-size: 0.85rem;
+    color: #1a1a1a;
+    line-height: 1.4;
+}
+
+.index_ten_section_link {
+    color: #1a1a1a;
+    font-size: 0.78rem;
+    transition: color 0.2s ease;
+}
+
+.index_ten_section_card:hover .index_ten_section_link {
+    color: #bfa15f;
+}
+
+/* CTA Banner Styling */
+.index_ten_section_cta_banner {
+    background-color: #0d382c;
+    /* Dark Green */
+}
+
+.index_ten_section_cta_title {
+    font-family: serif;
+    font-size: 2.2rem;
+    line-height: 1.2;
+}
+
+.index_ten_section_cta_desc {
+    font-size: 0.9rem;
+    max-width: 320px;
+}
+
+/* Banner Buttons */
+.index_ten_section_btn_gold {
+    background-color: #d6a147;
+    color: #ffffff;
+    border: none;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease;
+}
+
+.index_ten_section_btn_gold:hover {
+    background-color: #c28f37;
+    color: #ffffff;
+}
+
+.index_ten_section_btn_outline {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.index_ten_section_btn_outline:hover {
+    border-color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+/* Banner Right Decorative Plant */
+.index_ten_section_plant_img {
+    right: -20px;
+    bottom: -20px;
+    height: 110%;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+/* ----------------------------------
+   ELEVENTH SECTION - STORE INFO & MAP
+---------------------------------- */
+.index_eleven_section {
+    background-color: #faf8f5;
+}
+
+.index_eleven_section_icon {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+}
+
+.index_eleven_section_label {
+    font-size: 0.7rem;
+    letter-spacing: 0.5px;
+    color: #1a1a1a;
+}
+
+.index_eleven_section_text {
+    font-size: 0.72rem;
+    line-height: 1.4;
+}
+
+/* Map Frame Adjustments */
+.index_eleven_section_map_frame {
+    min-height: 180px;
+    filter: contrast(102%);
+}
+
+.index_eleven_section_map_badge {
+    bottom: 15px;
+    right: 15px;
+    z-index: 5;
+    border: 1px solid #f0f0f0;
+}
+
+.index_eleven_section_pin_icon {
+    font-size: 1.2rem;
+}
+
+.index_eleven_section_badge_title {
+    font-size: 0.78rem;
+    color: #1a1a1a;
+}
+
+.index_eleven_section_map_badge small {
+    font-size: 0.68rem;
+}
+
+/* footer section stylings  */
+/* ----------------------------------
+   FOOTER SECTION STYLING
+---------------------------------- */
+.footer_section {
+    background-color: #0c2b23;
+    /* Deep Dark Green matching the image */
+    color: #e0e0e0;
+    font-size: 0.82rem;
+}
+
+/* Logo */
+.footer_logo {
+    max-height: 48px;
+    object-fit: contain;
+}
+
+/* Description Text */
+.footer_desc {
+    color: #b0c2bd;
+    line-height: 1.5;
+    font-size: 0.8rem;
+    max-width: 250px;
+}
+
+/* Social Media Circle Buttons */
+.footer_social_link {
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 0.75rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer_social_link:hover {
+    background-color: #bfa15f;
+    border-color: #bfa15f;
+    color: #0c2b23;
+}
+
+/* Column Titles (Gold / Yellow Accent) */
+.footer_title {
+    color: #c9a35e;
+    /* Gold color from image */
+    letter-spacing: 1.5px;
+    font-size: 0.78rem;
+}
+
+/* Navigation Links */
+.footer_links li a {
+    color: #d1deda;
+    font-size: 0.8rem;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer_links li a:hover {
+    color: #c9a35e;
+    padding-left: 3px;
+}
+
+/* Contact Details */
+.footer_contact_icon {
+    font-size: 0.85rem;
+}
+
+.footer_contact_text {
+    color: #d1deda;
+    font-size: 0.8rem;
+}
+
+a.footer_contact_text:hover {
+    color: #c9a35e;
+}
+
+/* WhatsApp Green Button */
+.footer_whatsapp_btn {
+    background-color: #25d366;
+    /* WhatsApp Green */
+    border: none;
+    font-size: 0.82rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.footer_whatsapp_btn:hover {
+    background-color: #1eb957;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.footer_whatsapp_icon {
+    font-size: 1rem;
+}
+
+
+
+/* about  page stylings  */
+/* ----------------------------------
+   FIRST SECTION - ABOUT HERO BANNER
+---------------------------------- */
+.about_first_section {
+    min-height: 420px;
+    background-color: #0d0d0d;
+}
+
+.about_first_section_subtitle {
+    color: #c9a35e;
+    /* Accent Gold */
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.about_first_section_title {
+    font-family: serif;
+    font-size: 2.5rem;
+    line-height: 1.25;
+}
+
+.about_first_section_desc {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    max-width: 480px;
+}
+
+.about_first_section_breadcrumb {
+    font-size: 0.85rem;
+}
+
+.about_first_section_active_page {
+    color: #c9a35e;
+}
+
+/* Background & Gradient Overlay Setup */
+.about_first_section_bg {
+    z-index: 1;
+}
+
+.about_first_section_overlay {
+    background: linear-gradient(90deg,
+            rgba(12, 12, 12, 0.98) 0%,
+            rgba(12, 12, 12, 0.85) 40%,
+            rgba(12, 12, 12, 0.2) 100%);
+}
+
+/* Responsive adjustment for Mobile */
+@media (max-width: 767px) {
+    .about_first_section_title {
+        font-size: 1.8rem;
+    }
+
+    .about_first_section_overlay {
+        background: rgba(12, 12, 12, 0.85);
+    }
+}
+
+/* ----------------------------------
+   SECOND SECTION - WHO WE ARE & STATS
+---------------------------------- */
+.about_second_section {
+    background-color: #faf8f5;
+}
+
+.about_second_section_subtitle {
+    color: #c9a35e;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+}
+
+.about_second_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2rem;
+    line-height: 1.3;
+}
+
+.about_second_section_desc {
+    font-size: 0.82rem;
+    line-height: 1.6;
+}
+
+/* Dark Green Button */
+.about_second_section_btn {
+    background-color: #0c2b23;
+    color: #ffffff;
+    border: none;
+    font-size: 0.82rem;
+    transition: background-color 0.3s ease;
+}
+
+.about_second_section_btn:hover {
+    background-color: #154539;
+    color: #ffffff;
+}
+
+/* Store Front Central Image Box */
+.about_second_section_img_box {
+    height: 380px;
+}
+
+/* Stat Cards & Icon Styling */
+.about_second_section_icon_circle {
+    width: 44px;
+    height: 44px;
+    background-color: #0c2b23;
+    color: #c9a35e;
+    /* Gold Icon inside Dark Green Circle */
+    border-radius: 50%;
+    font-size: 1.1rem;
+}
+
+.about_second_section_stat_number {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 1.9rem;
+}
+
+.about_second_section_stat_label {
+    font-size: 0.75rem;
+}
+
+
+
+/* ----------------------------------
+   THIRD SECTION - MISSION, VISION, VALUES
+---------------------------------- */
+.about_third_section {
+    background-color: #faf8f5;
+}
+
+/* Cream Background Card */
+.bg-white-cream {
+    background-color: #f7f3eb;
+    border: 1px solid #eee7db;
+}
+
+.about_third_section_icon {
+    font-size: 1.8rem;
+    color: #c9a35e;
+    /* Gold color */
+}
+
+.about_third_section_title {
+    /* color: #1a1a1a; */
+    color: #0c2b23;
+    font-family: serif;
+    font-size: 1.35rem;
+}
+
+.about_third_section_desc {
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.about_third_section_check {
+    color: #0c2b23;
+    /* Dark Green Check Icon */
+    font-size: 0.85rem;
+}
+
+.about_third_section_val_text {
+    font-size: 0.78rem;
+    color: #2c2c2c;
+}
+
+/* Vertical Separator for Desktop */
+@media (min-width: 768px) {
+    .border-end-md {
+        border-right: 1px solid #e2d9c8;
+    }
+}
+
+/* ----------------------------------
+   FOURTH SECTION - OUR JOURNEY TIMELINE
+---------------------------------- */
+.about_fouth_section {
+    background-color: #faf8f5;
+}
+
+.about_fouth_section_subtitle {
+    color: #c9a35e;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+}
+
+.about_fouth_section_title {
+    color: #1a1a1a;
+    font-family: serif;
+    font-size: 2.1rem;
+}
+
+/* Timeline Horizontal Line & Dots */
+.about_fouth_section_line {
+    position: absolute;
+    top: 26px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background-color: #d8c29d;
+    /* Gold Line */
+    z-index: 1;
+}
+
+.about_fouth_section_line::before,
+.about_fouth_section_line::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background-color: #faf8f5;
+    border: 2px solid #c9a35e;
+    border-radius: 50%;
+}
+
+.about_fouth_section_line::before {
+    left: 23%;
+}
+
+.about_fouth_section_line::after {
+    right: 23%;
+}
+
+/* Icon Circle Styling */
+.about_fouth_section_icon_circle {
+    width: 54px;
+    height: 54px;
+    background-color: #0c2b23;
+    /* Dark Green Circle */
+    color: #c9a35e;
+    /* Gold Icon */
+    border-radius: 50%;
+    font-size: 1.25rem;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 0 6px #faf8f5;
+    /* Clean gap around circle */
+}
+
+.about_fouth_section_year {
+    color: #c9a35e;
+    font-size: 1.25rem;
+    font-family: serif;
+}
+
+.about_fouth_section_item_title {
+    /* color: #1a1a1a; */
+    color: #0c2b23;
+    font-size: 0.88rem;
+}
+
+.about_fouth_section_desc {
+    font-size: 0.76rem;
+    line-height: 1.5;
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+/* Custom 5 Columns Breakdown for Desktop */
+@media (min-width: 992px) {
+    .col-lg-custom-5 {
+        flex: 0 0 auto;
+        width: 20%;
+    }
+}
+
+
+
+
+/* ----------------------------------
+   FIFTH SECTION - WHY CHOOSE US
+---------------------------------- */
+.about_fifth_section {
+    background-color: #0c2b23;
+    /* Deep Dark Green matching the image */
+}
+
+.about_fifth_section_content {
+    background-color: #0c2b23;
+}
+
+.about_fifth_section_subtitle {
+    color: #c9a35e;
+    /* Accent Gold */
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+}
+
+.about_fifth_section_title {
+    font-family: serif;
+    font-size: 2.1rem;
+    line-height: 1.25;
+}
+
+.about_fifth_section_desc {
+    font-size: 0.82rem;
+    line-height: 1.6;
+}
+
+/* Feature Grid List */
+.about_fifth_section_icon {
+    color: #c9a35e;
+    /* Gold Icon */
+    font-size: 0.95rem;
+    width: 22px;
+    flex-shrink: 0;
+}
+
+.about_fifth_section_feature_text {
+    font-size: 0.78rem;
+    line-height: 1.3;
+}
+
+/* Image Column Fix */
+.about_fifth_section_img_col {
+    min-height: 420px;
+}
+
+/* ----------------------------------
+   SIXTH SECTION - CONTACT INFO BAR
+---------------------------------- */
+.about_sixth_section {
+    background-color: #faf8f5;
+}
+
+.about_sixth_section_card {
+    border-color: #f0eada !important;
+}
+
+.about_sixth_section_icon {
+    color: #1a1a1a;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.about_sixth_section_label {
+    font-size: 0.82rem;
+    color: #1a1a1a;
+}
+
+.about_sixth_section_text {
+    font-size: 0.75rem;
+    line-height: 1.45;
+}
+
+/* Vertical Separator lines between columns on desktop */
+@media (min-width: 992px) {
+    .about_sixth_section_col {
+        border-right: 1px solid #eee8d8;
+    }
+}
+
+
+/* ----------------------------------
+   PROJECT FIRST SECTION - HERO BANNER
+---------------------------------- */
+.project_first_section {
+    min-height: 400px;
+    background-color: #121212;
+}
+
+.min-vh-50 {
+    min-height: 480px;
+}
+
+/* Background Image & Overlay */
+.project_first_section_bg img {
+    object-position: center right;
+    /* Ensures the couch and interior stay nicely visible */
+}
+
+/* Linear Gradient to match the exact dark blend on the left */
+.project_first_section_overlay {
+    background: linear-gradient(90deg,
+            #121110 0%,
+            rgba(18, 17, 16, 0.95) 30%,
+            rgba(18, 17, 16, 0.6) 60%,
+            rgba(18, 17, 16, 0.15) 100%);
+}
+
+/* Mobile Fallback Overlay */
+@media (max-width: 767.98px) {
+    .project_first_section_overlay {
+        background: linear-gradient(180deg,
+                rgba(18, 17, 16, 0.92) 0%,
+                rgba(18, 17, 16, 0.8) 100%);
+    }
+}
+
+/* Text & Typography Styling */
+.project_first_section_subtitle {
+    color: #c9a35e;
+    /* Accent Gold */
+    letter-spacing: 2.5px;
+    font-size: 0.78rem;
+}
+
+.project_first_section_title {
+    font-family: serif;
+    font-size: 2.75rem;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+}
+
+.project_first_section_desc {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    max-width: 380px;
+}
+
+/* Breadcrumb Styling */
+.project_first_section_breadcrumb .breadcrumb-item+.breadcrumb-item::before {
+    content: ">";
+    color: #ffffff;
+    font-size: 0.8rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+.project_first_section_breadcrumb .breadcrumb-item a {
+    font-size: 0.88rem;
+    transition: color 0.2s ease;
+}
+
+.project_first_section_breadcrumb .breadcrumb-item a:hover {
+    color: #c9a35e !important;
+}
+
+.project_first_section_active_page {
+    color: #c9a35e !important;
+    /* Active Page Gold Accent */
+    font-size: 0.88rem;
+}
+
+
+/* ----------------------------------
+   PROJECT SECOND SECTION - GRID & FILTER
+---------------------------------- */
+.project_second_section {
+    background-color: #faf8f5;
+}
+
+/* Filter Button Pills (Desktop) */
+.project_second_section_filter_btn {
+    background-color: #f0ebe1;
+    color: #333333;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 8px 18px;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.project_second_section_filter_btn:hover {
+    background-color: #e5decb;
+    color: #0c2b23;
+}
+
+/* Active State Pill (Matches Image) */
+.project_second_section_filter_btn.active {
+    background-color: #0c2b23;
+    /* Dark Green */
+    color: #ffffff;
+}
+
+/* Mobile Select Field Styling */
+.project_second_section_mobile_select {
+    border-color: #dcd3c1;
+    font-size: 0.88rem;
+    color: #0c2b23;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Card Styling */
+.project_second_section_card {
+    border-color: #eee7db !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project_second_section_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Image Container Fixed Aspect Ratio */
+.project_second_section_img_wrap {
+    height: 210px;
+    overflow: hidden;
+}
+
+.project_second_section_img_wrap img {
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.project_second_section_card:hover .project_second_section_img_wrap img {
+    transform: scale(1.05);
+}
+
+/* Top-Left Dark Green Badge */
+.project_second_section_badge {
+    background-color: #0c2b23;
+    color: #ffffff;
+    font-size: 0.68rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 5px;
+    letter-spacing: 0.3px;
+}
+
+/* Card Typography & Links */
+.project_second_section_card_title {
+    font-size: 1rem;
+    color: #1a1a1a;
+    font-family: serif;
+}
+
+.project_second_section_location {
+    font-size: 0.75rem;
+}
+
+.text-gold {
+    color: #c9a35e;
+}
+
+.project_second_section_card_desc {
+    font-size: 0.78rem;
+    line-height: 1.45;
+}
+
+.project_second_section_link {
+    color: #1a1a1a;
+    font-size: 0.8rem;
+    transition: color 0.2s ease;
+}
+
+.project_second_section_link:hover {
+    color: #c9a35e;
+}
+
+/* Animation class for filtering */
+.project_second_section_item {
+    transition: all 0.35s ease;
+}
+
+.project_second_section_item.hide_item {
+    display: none !important;
+}
+
+.project_second_section_item.fade-in_item {
+    animation: fadeIn 0.4s forwards ease-in-out;
+}
+
+/* ----------------------------------
+   PROJECT THIRD SECTION - CTA BANNER
+---------------------------------- */
+.project_third_section {
+    background-color: #faf8f5;
+}
+
+/* Card Container Base */
+.project_third_section_card {
+    background-color: #0c2b23;
+    /* Deep Dark Green */
+    min-height: 280px;
+    box-shadow: 0 10px 30px rgba(12, 43, 35, 0.15);
+}
+
+/* Background Image Alignment */
+.project_third_section_bg img {
+    object-position: center right;
+}
+
+/* Dark Green Gradient Fade across image */
+.project_third_section_overlay {
+    background: linear-gradient(90deg,
+            #0c2b23 0%,
+            #0c2b23 45%,
+            rgba(12, 43, 35, 0.85) 65%,
+            rgba(12, 43, 35, 0.2) 100%);
+}
+
+/* Mobile Gradient Overlay Adjustment */
+@media (max-width: 991.98px) {
+    .project_third_section_overlay {
+        background: linear-gradient(180deg,
+                rgba(12, 43, 35, 0.95) 0%,
+                rgba(12, 43, 35, 0.85) 100%);
+    }
+}
+
+/* Typography Styling */
+.project_third_section_title {
+    font-family: serif;
+    font-size: 2rem;
+    letter-spacing: -0.3px;
+}
+
+.project_third_section_desc {
+    font-size: 0.82rem;
+    line-height: 1.5;
+    max-width: 420px;
+}
+
+/* Feature Icons Styling */
+.project_third_section_icon {
+    color: #c9a35e;
+    /* Accent Gold */
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+}
+
+.project_third_section_feat_text {
+    font-size: 0.72rem;
+    line-height: 1.25;
+    color: #ffffff;
+}
+
+/* Buttons Styling */
+
+/* Solid Gold Primary Button */
+.project_third_section_btn_primary {
+    background-color: #c9a35e;
+    color: #ffffff;
+    border: 1px solid #c9a35e;
+    font-size: 0.82rem;
+    transition: all 0.3s ease;
+}
+
+.project_third_section_btn_primary:hover {
+    background-color: #b5904d;
+    color: #ffffff;
+    border-color: #b5904d;
+    transform: translateY(-2px);
+}
+
+/* Dark Outline Secondary Button */
+.project_third_section_btn_outline {
+    background-color: rgba(12, 43, 35, 0.6);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: 0.82rem;
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+}
+
+.project_third_section_btn_outline:hover {
+    background-color: #ffffff;
+    color: #0c2b23;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+
+/* ----------------------------------
+   PROJECT FILTER SECTION
+---------------------------------- */
+.project_filter_section {
+    background-color: #faf8f5;
+}
+
+/* Common Typography & Helper Colors */
+.text-gold {
+    color: #c9a35e !important;
+}
+
+.extra-small {
+    font-size: 0.75rem;
+}
+
+.project_filter_section_heading {
+    font-family: serif;
+    color: #1a1a1a;
+    font-size: 1.75rem;
+}
+
+/* Sidebar Categories Header */
+.project_filter_section_cat_header {
+    background-color: #0c2b23;
+    /* Dark Forest Green */
+    letter-spacing: 0.5px;
+    font-size: 0.75rem;
+}
+
+/* Sidebar Category Item Styling */
+.project_filter_section_cat_item {
+    font-size: 0.82rem;
+    transition: all 0.2s ease;
+    color: #333333;
+}
+
+.project_filter_section_cat_item i {
+    font-size: 0.85rem;
+    width: 18px;
+    text-align: center;
+}
+
+.project_filter_section_cat_item:hover {
+    background-color: #f3efe6;
+    color: #0c2b23 !important;
+}
+
+.project_filter_section_cat_item.active {
+    background-color: #f5efe3 !important;
+    color: #0c2b23 !important;
+}
+
+/* Custom Price Range Slider */
+.project_filter_section_range::-webkit-slider-thumb {
+    background: #c9a35e;
+}
+
+.project_filter_section_range::-moz-range-thumb {
+    background: #c9a35e;
+}
+
+/* View Toggle Buttons */
+.project_filter_section_view_btn.active {
+    background-color: #0c2b23 !important;
+    color: #ffffff !important;
+}
+
+/* Product Cards Styling */
+.project_filter_section_product_card {
+    border-color: #ede7dc !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project_filter_section_product_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.project_filter_section_img_wrap {
+    height: 175px;
+    overflow: hidden;
+    background-color: #f4f4f4;
+}
+
+.project_filter_section_img_wrap img {
+    height: 100%;
+    transition: transform 0.4s ease;
+}
+
+.project_filter_section_product_card:hover .project_filter_section_img_wrap img {
+    transform: scale(1.05);
+}
+
+/* Wishlist Icon Button */
+.project_filter_section_wishlist {
+    width: 28px;
+    height: 28px;
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #ffffff;
+    backdrop-filter: blur(2px);
+    border: none;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.project_filter_section_wishlist:hover {
+    background-color: #ffffff;
+    color: #e74c3c;
+}
+
+/* Card Link */
+.project_filter_section_link {
+    color: #1a1a1a;
+    transition: color 0.2s ease;
+}
+
+.project_filter_section_link:hover {
+    color: #c9a35e;
+}
+
+/* Pagination Styling */
+.project_filter_section_pagination .page-link {
+    color: #333333;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 6px 12px;
+}
+
+.project_filter_section_pagination .page-link.active {
+    background-color: #0c2b23 !important;
+    color: #ffffff !important;
+}
+
+.project_filter_section_product_item {
+    transition: all 0.35s ease;
+}
+
+.project_filter_section_product_item.hide_product_item {
+    display: none !important;
+}
+
+.project_filter_section_product_item.fade-in_product_item {
+    animation: fadeIn 0.4s forwards ease-in-out;
+}
+
+/* contact page stylings  */
+.text-gold {
+    color: var(--index-gold-accent) !important;
+}
+
+.extra-small {
+    font-size: 0.78rem;
+}
+
+/* Decorative Line under titles */
+.contact_second_section_line_dec {
+    width: 32px;
+    height: 2px;
+    background-color: var(--index-gold-accent);
+    position: relative;
+}
+
+.contact_second_section_line_dec::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: var(--index-gold-accent);
+    border-radius: 50%;
+    top: -2px;
+    left: 13px;
+}
+
+/* ---------------------------------------------------
+   CONTACT FIRST SECTION
+--------------------------------------------------- */
+.contact_first_section {
+    background-color: var(--index-primary-green);
+    min-height: 420px;
+}
+
+.contact_first_section_bg img {
+    object-position: center right;
+}
+
+/* Gradient Overlay blending background image into deep primary green left side */
+.contact_first_section_overlay {
+    background: linear-gradient(90deg,
+            #0f2d22 0%,
+            #0f2d22 45%,
+            rgba(15, 45, 34, 0.85) 70%,
+            rgba(15, 45, 34, 0.25) 100%);
+}
+
+@media (max-width: 991.98px) {
+    .contact_first_section_overlay {
+        background: linear-gradient(180deg,
+                rgba(15, 45, 34, 0.95) 0%,
+                rgba(15, 45, 34, 0.8) 100%);
+    }
+}
+
+.contact_first_section_breadcrumb .breadcrumb-item+.breadcrumb-item::before {
+    color: var(--index-white);
+    content: ">";
+    font-size: 0.75rem;
+}
+
+.contact_first_section_title {
+    font-family: serif;
+    font-size: 2.5rem;
+    line-height: 1.15;
+}
+
+.contact_first_section_desc {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    max-width: 480px;
+}
+
+.contact_first_section_icon {
+    color: var(--index-gold-accent);
+    font-size: 1.1rem;
+}
+
+.contact_first_section_feat_text {
+    font-size: 0.72rem;
+    color: var(--index-white);
+    letter-spacing: 0.2px;
+}
+
+.contact_first_section_divider {
+    width: 1px;
+    height: 24px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* ---------------------------------------------------
+   CONTACT SECOND SECTION
+--------------------------------------------------- */
+.contact_second_section {
+    background-color: var(--index-navbar-bg);
+}
+
+.contact_second_section_heading,
+.contact_second_section_form_title {
+    font-family: serif;
+    color: #1a1a1a;
+    font-size: 1.75rem;
+}
+
+.contact_second_section_subtext {
+    color: var(--index-text-muted) !important;
+}
+
+/* Info Cards */
+.contact_second_section_info_card {
+    border: 1px solid var(--card-border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact_second_section_info_card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05) !important;
+}
+
+.contact_second_section_icon_box {
+    width: 44px;
+    height: 44px;
+    background-color: var(--index-primary-green);
+    color: var(--index-gold-accent);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+/* Form Styling */
+.contact_second_section_form_card {
+    border-color: var(--card-border) !important;
+}
+
+.contact_second_section_input {
+    background-color: var(--input-bg);
+    border: 1px solid #dce1dd;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+    color: #333333;
+}
+
+.contact_second_section_input::placeholder {
+    color: var(--index-text-muted);
+    font-size: 0.82rem;
+}
+
+.contact_second_section_input:focus {
+    background-color: var(--index-white);
+    border-color: var(--index-gold-accent);
+    box-shadow: 0 0 0 0.2rem rgba(197, 160, 89, 0.18);
+}
+
+/* Checkbox */
+.contact_second_section_checkbox {
+    border-color: #d2d7d4;
+    cursor: pointer;
+}
+
+.contact_second_section_checkbox:checked {
+    background-color: var(--index-primary-green);
+    border-color: var(--index-primary-green);
+}
+
+/* Submit Button */
+.contact_second_section_submit_btn {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    border: none;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.contact_second_section_submit_btn:hover {
+    background-color: var(--index-bg-dark);
+    color: var(--index-white);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(15, 45, 34, 0.25);
+}
+
+
+/* ---------------------------------------------------
+   CONTACT THIRD SECTION (Showrooms & Map)
+--------------------------------------------------- */
+.contact_third_section {
+    background-color: var(--index-navbar-bg);
+}
+
+.contact_third_section_heading {
+    font-family: serif;
+    color: #1a1a1a;
+    font-size: 1.75rem;
+}
+
+.contact_third_section_subtext {
+    color: var(--index-text-muted);
+}
+
+.contact_third_section_line_dec {
+    width: 32px;
+    height: 2px;
+    background-color: var(--index-gold-accent);
+    position: relative;
+}
+
+.contact_third_section_line_dec::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: var(--index-gold-accent);
+    border-radius: 50%;
+    top: -2px;
+    left: 13px;
+}
+
+/* Card Styling */
+.contact_third_section_card {
+    border-color: var(--card-border) !important;
+    transition: transform 0.25 ease, box-shadow 0.25s ease;
+}
+
+.contact_third_section_card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06) !important;
+}
+
+.contact_third_section_img_box {
+    height: 125px;
+    background-color: #f0f0f0;
+}
+
+.contact_third_section_img_box img {
+    height: 100%;
+}
+
+/* Round Badge Icon floating between image & body */
+.contact_third_section_badge_icon {
+    width: 34px;
+    height: 34px;
+    background-color: var(--index-primary-green);
+    color: var(--index-gold-accent);
+    font-size: 0.85rem;
+    position: absolute;
+    bottom: -17px;
+    left: 16px;
+    border: 2px solid var(--index-white);
+    z-index: 2;
+}
+
+.contact_third_section_card_body {
+    padding-top: 24px !important;
+}
+
+.contact_third_section_card_title {
+    font-family: serif;
+    font-size: 1.05rem;
+    color: #111111;
+}
+
+.contact_third_section_card_subtitle {
+    font-family: serif;
+    font-size: 0.9rem;
+}
+
+.contact_third_section_address {
+    font-size: 0.73rem;
+    line-height: 1.45;
+    min-height: 60px;
+}
+
+.contact_third_section_phone {
+    font-size: 0.75rem;
+}
+
+.contact_third_section_phone_icon {
+    color: var(--index-gold-accent);
+    font-size: 0.78rem;
+}
+
+/* Map Box Styling */
+.contact_third_section_map_box {
+    min-height: 330px;
+    border-color: var(--card-border) !important;
+}
+
+
+/* ---------------------------------------------------
+   CONTACT FOUR SECTION (Features Banner)
+--------------------------------------------------- */
+.contact_four_section {
+    background-color: var(--index-navbar-bg);
+}
+
+.contact_four_section_box {
+    border-color: var(--card-border) !important;
+}
+
+.contact_four_section_icon {
+    color: var(--index-gold-accent);
+    font-size: 1.8rem;
+    flex-shrink: 0;
+}
+
+.contact_four_section_text {
+    font-family: serif;
+    font-size: 0.82rem;
+}
+
+/* Vertical Divider between feature items */
+.contact_four_section_divider {
+    width: 1px;
+    height: 38px;
+    background-color: #e5eae6;
+}
+
+/* brands stylings  */
+/* ---------------------------------------------------
+   BRANDS SECOND SECTION STYLING
+--------------------------------------------------- */
+.brands_second_section {
+    background-color: var(--index-navbar-bg);
+}
+
+.brands_second_section_subtitle {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+}
+
+.brands_second_section_heading {
+    font-family: serif;
+    color: #111111;
+    font-size: 1.85rem;
+}
+
+/* Line Decorative Accent */
+.brands_second_section_line_dec {
+    width: 32px;
+    height: 2px;
+    background-color: var(--index-gold-accent);
+    position: relative;
+}
+
+.brands_second_section_line_dec::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: var(--index-gold-accent);
+    border-radius: 50%;
+    top: -2px;
+    left: 13px;
+}
+
+/* Filter Tab Buttons */
+.brands_second_section_filter_btn {
+    border: none;
+    background: transparent;
+    color: #4a504c;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 50px;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.brands_second_section_filter_btn:hover {
+    color: var(--index-primary-green);
+}
+
+.brands_second_section_filter_btn.active {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    box-shadow: 0 4px 10px rgba(15, 45, 34, 0.2);
+}
+
+/* Brand Card Styling */
+.brands_second_section_card {
+    border-color: var(--card-border) !important;
+    /* min-height: 210px; */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.brands_second_section_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06) !important;
+}
+
+.brands_second_section_logo_box {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.brands_second_section_logo_box img {
+    max-height: 52px;
+    max-width: 85%;
+    object-fit: contain;
+    filter: grayscale(10%);
+    transition: filter 0.25s ease;
+}
+
+.brands_second_section_card:hover .brands_second_section_logo_box img {
+    filter: grayscale(0%);
+}
+
+.brands_second_section_title {
+    font-family: serif;
+    font-size: 0.95rem;
+    color: #1a1a1a;
+}
+
+.brands_second_section_category {
+    font-size: 0.72rem;
+    color: var(--index-text-muted) !important;
+}
+
+.brands_second_section_link {
+    font-size: 0.72rem;
+    transition: gap 0.2s ease;
+}
+
+.brands_second_section_link:hover {
+    color: var(--index-primary-green) !important;
+}
+
+/* Smooth Fade Animation for Filtering */
+.brand_item {
+    transition: all 0.35s ease;
+}
+
+.brand_item.hide {
+    display: none !important;
+}
+
+.brand_item.fade-in {
+    animation: fadeIn 0.4s forwards ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+
+
+/* ---------------------------------------------------
+   BRANDS THIRD SECTION (Banner Section)
+--------------------------------------------------- */
+.brands_third_section {
+    background-color: var(--index-navbar-bg);
+}
+
+.brands_third_section_box {
+    background-color: var(--index-primary-green);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brands_third_section_subtitle {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+}
+
+.brands_third_section_title {
+    font-family: serif;
+    font-size: 1.85rem;
+}
+
+.brands_third_section_icon {
+    color: var(--index-gold-accent);
+    font-size: 1.75rem;
+}
+
+/* Vertical Dividers inside Banner */
+.brands_third_section_divider {
+    width: 1px;
+    height: 42px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* ---------------------------------------------------
+   BRANDS FOURTH SECTION (Featured Collections)
+--------------------------------------------------- */
+.brands_fourth_section {
+    background-color: var(--index-navbar-bg);
+}
+
+.brands_fourth_section_subtitle {
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+}
+
+.brands_fourth_section_heading {
+    font-family: serif;
+    color: #111111;
+    font-size: 1.85rem;
+}
+
+/* Decorative Line */
+.brands_fourth_section_line_dec {
+    width: 32px;
+    height: 2px;
+    background-color: var(--index-gold-accent);
+    position: relative;
+}
+
+.brands_fourth_section_line_dec::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: var(--index-gold-accent);
+    border-radius: 50%;
+    top: -2px;
+    left: 13px;
+}
+
+/* Featured Card Styling */
+.brands_fourth_section_card {
+    height: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.brands_fourth_section_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.brands_fourth_section_card img {
+    transition: transform 0.5s ease;
+}
+
+.brands_fourth_section_card:hover img {
+    transform: scale(1.06);
+}
+
+/* Gradient Overlay over Background Images */
+.brands_fourth_section_overlay {
+    background: linear-gradient(180deg,
+            rgba(0, 0, 0, 0.05) 0%,
+            rgba(0, 0, 0, 0.4) 50%,
+            rgba(12, 16, 14, 0.92) 100%);
+}
+
+.brands_fourth_section_card_title {
+    font-family: serif;
+    font-size: 1.15rem;
+}
+
+.brands_fourth_section_card_desc {
+    letter-spacing: 0.2px;
+}
+
+.brands_fourth_section_link {
+    transition: gap 0.2s ease;
+}
+
+.brands_fourth_section_card:hover .brands_fourth_section_link {
+    gap: 10px !important;
+}
+
+/* blogs stylings  */
+/* ---------------------------------------------------
+   BLOGS FIRST SECTION STYLING
+--------------------------------------------------- */
+.blogs_first_section {
+    background-color: var(--index-navbar-bg);
+}
+
+/* Sort Select Box */
+.blogs_first_section_sort_select {
+    border-color: var(--card-border);
+    border-radius: 8px;
+    padding: 6px 12px;
+    color: #333333;
+    width: 150px;
+}
+
+.blogs_first_section_sort_select:focus {
+    border-color: var(--index-gold-accent);
+    box-shadow: 0 0 0 0.2rem rgba(197, 160, 89, 0.15);
+}
+
+/* Blog Card Styling */
+.blogs_first_section_card {
+    border-color: var(--card-border) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.blogs_first_section_card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.06) !important;
+}
+
+.blogs_first_section_img_box {
+    height: 140px;
+    background-color: #f2f4f3;
+}
+
+.blogs_first_section_img_box img {
+    transition: transform 0.4s ease;
+}
+
+.blogs_first_section_card:hover .blogs_first_section_img_box img {
+    transform: scale(1.05);
+}
+
+.blogs_first_section_badge {
+    background-color: var(--index-primary-green);
+    font-size: 0.68rem;
+    letter-spacing: 0.2px;
+}
+
+.blogs_first_section_card_title {
+    font-family: serif;
+    font-size: 0.95rem;
+    line-height: 1.3;
+}
+
+.blogs_first_section_card_desc {
+    line-height: 1.45;
+    color: var(--index-text-muted) !important;
+}
+
+.blogs_first_section_readmore {
+    transition: gap 0.2s ease;
+}
+
+.blogs_first_section_card:hover .blogs_first_section_readmore {
+    color: var(--index-primary-green) !important;
+}
+
+/* Pagination Bar */
+.blogs_first_section_page_link {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #333;
+    transition: all 0.2s ease;
+}
+
+.blogs_first_section_page_link.active {
+    background-color: var(--index-primary-green) !important;
+    color: var(--index-white) !important;
+    border: none;
+}
+
+.blogs_first_section_page_link:hover:not(.active) {
+    background-color: var(--index-gold-accent) !important;
+    color: var(--index-white) !important;
+    border-color: var(--index-gold-accent) !important;
+}
+
+/* Sidebar Search Box */
+.blogs_first_section_search_input {
+    border-color: var(--card-border);
+    border-top-left-radius: 8px !important;
+    border-bottom-left-radius: 8px !important;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+}
+
+.blogs_first_section_search_input:focus {
+    border-color: var(--index-gold-accent);
+    box-shadow: none;
+}
+
+.blogs_first_section_search_btn {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    border-top-right-radius: 8px !important;
+    border-bottom-right-radius: 8px !important;
+    padding: 10px 16px;
+    font-size: 0.82rem;
+}
+
+.blogs_first_section_search_btn:hover {
+    background-color: var(--index-bg-dark);
+    color: var(--index-white);
+}
+
+/* Sidebar Cards */
+.blogs_first_section_sidebar_card {
+    border-color: var(--card-border) !important;
+}
+
+.blogs_first_section_sidebar_title {
+    font-family: serif;
+    color: #111111;
+    font-size: 1.15rem;
+}
+
+/* Category Item Hover */
+.blogs_first_section_category_list li a {
+    transition: color 0.2s ease;
+}
+
+.blogs_first_section_category_list li:hover a {
+    color: var(--index-gold-accent) !important;
+}
+
+/* Popular Posts */
+.blogs_first_section_pop_img {
+    width: 68px;
+    height: 52px;
+    background-color: #f0f0f0;
+}
+
+.blogs_first_section_pop_title {
+    font-family: serif;
+    transition: color 0.2s ease;
+}
+
+.blogs_first_section_popular_list a:hover .blogs_first_section_pop_title {
+    color: var(--index-gold-accent) !important;
+}
+
+/* Promo Box */
+.blogs_first_section_promo_box {
+    background-color: var(--index-primary-green);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.blogs_first_section_promo_icon {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--index-gold-accent);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--index-gold-accent);
+    font-size: 1.2rem;
+}
+
+.blogs_first_section_promo_title {
+    font-family: serif;
+    font-size: 1.15rem;
+}
+
+.blogs_first_section_promo_btn {
+    background-color: var(--index-gold-accent);
+    color: var(--index-primary-green);
+    border: none;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.blogs_first_section_promo_btn:hover {
+    background-color: var(--index-white);
+    color: var(--index-primary-green);
+}
+
+
+
+
+/* about navbar  */
+
+/* ---------------------------------------------------
+   ABOUT NAVBAR SECTION STYLING
+--------------------------------------------------- */
+.about_navbar_section {
+    background-color: var(--index-white);
+    border-bottom-color: var(--card-border) !important;
+    z-index: 1030;
+}
+
+/* Logo Image Styling */
+.about_navbar_section_logo {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Nav Link Styling */
+.about_navbar_section_link {
+    font-size: 0.85rem;
+    color: #111111 !important;
+    padding: 8px 4px !important;
+    position: relative;
+    transition: color 0.25s ease;
+}
+
+.about_navbar_section_link:hover {
+    color: var(--index-primary-green) !important;
+}
+
+/* Active Menu Item Bottom Gold Line (Matches 'Brands' in Image) */
+.about_navbar_section_link.active {
+    color: #111111 !important;
+}
+
+.about_navbar_section_link.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--index-gold-accent);
+    border-radius: 2px;
+}
+
+/* Circular Search Button */
+.about_navbar_section_search_btn {
+    width: 38px;
+    height: 38px;
+    background-color: #f4f6f5;
+    color: #222222;
+    font-size: 0.85rem;
+    transition: all 0.25s ease;
+}
+
+.about_navbar_section_search_btn:hover {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+}
+
+/* Get Quote Dark Green Button */
+.about_navbar_section_quote_btn {
+    background-color: var(--index-primary-green);
+    font-size: 0.82rem;
+    border: none;
+    padding-left: 16px !important;
+    padding-right: 12px !important;
+    transition: all 0.25s ease;
+}
+
+.about_navbar_section_quote_btn:hover {
+    background-color: var(--index-bg-dark);
+    color: var(--index-white) !important;
+}
+
+/* Circle Icon inside Get Quote Button */
+.about_navbar_section_btn_icon {
+    width: 22px;
+    height: 22px;
+    background-color: var(--index-gold-accent);
+    color: var(--index-primary-green);
+    font-size: 0.65rem;
+    transition: transform 0.25s ease;
+}
+
+.about_navbar_section_quote_btn:hover .about_navbar_section_btn_icon {
+    transform: translateX(2px);
+}
+
+/* WhatsApp Icon Styling */
+.about_navbar_section_whatsapp_btn {
+    color: #25d366;
+    font-size: 2rem;
+    transition: transform 0.25s ease;
+}
+
+.about_navbar_section_whatsapp_btn:hover {
+    transform: scale(1.1);
+    color: #1eb857;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .about_navbar_section_link.active::after {
+        display: none;
+    }
+}
+
+
+
+/* ---------------------------------------------------
+   ABOUT FOOTER SECTION STYLING
+--------------------------------------------------- */
+.about_footer_section {
+    background-color: #03231a;
+    /* Dark Forest Green background */
+    color: #e0e0e0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    position: relative;
+}
+
+/* Brand First Column Divider Line */
+@media (min-width: 992px) {
+    .about_footer_section_brand_col {
+        border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* Footer Section Headings (Gold Color) */
+.about_footer_section_title {
+    color: #c99b42;
+    /* Premium Gold Accent Color */
+    font-size: 0.85rem;
+    letter-spacing: 0.8px;
+}
+
+/* Links Styling */
+.about_footer_section_links li {
+    margin-bottom: 7px;
+}
+
+.about_footer_section_links a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 0.83rem;
+    transition: all 0.2s ease;
+}
+
+.about_footer_section_links a:hover {
+    color: #c99b42;
+    padding-left: 3px;
+}
+
+/* Circular Social Icons */
+.about_footer_section_social_icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.about_footer_section_social_icon:hover {
+    border-color: #c99b42;
+    background-color: #c99b42;
+    color: #03231a;
+}
+
+/* Contact List Icons (Gold Colored Outlines) */
+.about_footer_section_contact_icon {
+    color: #c99b42;
+    font-size: 0.9rem;
+    width: 16px;
+    text-align: center;
+}
+
+/* Floating WhatsApp Button */
+.about_footer_section_whatsapp_float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background-color: #25d366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+}
+
+.about_footer_section_whatsapp_float:hover {
+    transform: scale(1.1);
+    color: #ffffff;
+}
+
+/* Bottom Bar Styling */
+.about_footer_section_bottom {
+    font-size: 0.78rem;
+}
+
+@keyframes heroFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

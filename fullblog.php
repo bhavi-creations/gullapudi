@@ -109,6 +109,17 @@ $count_stmt->close();
             color: #000000 !important;
         }
 
+        /* Backend content lo images mobile lo overflow avvakunda */
+        .content-wrapper img {
+            max-width: 100% !important;
+            height: auto !important;
+        }
+
+        .content-wrapper iframe,
+        .content-wrapper video {
+            max-width: 100% !important;
+        }
+
         .blog-title {
             color: black;
             font-weight: 800;
@@ -167,12 +178,41 @@ $count_stmt->close();
         .fullblogs_section_1 {
             background-color: white !important;
         }
+
+        .hero-media {
+            max-width: 800px;
+            width: 100%;
+            border-radius: 15px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .hero-media img,
+        .hero-media video {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        @media (max-width: 768px) {
+            .hero-media {
+                max-width: 100%;
+            }
+
+            .blog-title {
+                font-size: 1.6rem;
+            }
+
+            .content-wrapper {
+                word-break: break-word;
+            }
+        }
     </style>
 </head>
 
 <body>
 
-    <?php include 'header.php'; ?>
+    <?php include 'about_navbar.php'; ?>
 
     <main class="fullblogs_section">
         <div class="container py-5">
@@ -189,11 +229,11 @@ $count_stmt->close();
 
             <div class="text-center mb-5">
                 <?php if (!empty($video)): ?>
-                    <video controls class="w-100 shadow" style="max-width:800px; border-radius:15px;">
+                    <video controls class="hero-media shadow">
                         <source src="./admin/uploads/videos/<?= $video ?>" type="video/mp4">
                     </video>
                 <?php elseif (!empty($main_image)): ?>
-                    <img src="./admin/uploads/photos/<?= $main_image ?>" class="shadow" style="max-height:500px; width:auto; border-radius: 15px;">
+                    <img src="./admin/uploads/photos/<?= $main_image ?>" alt="<?= htmlspecialchars($title) ?>" class="hero-media shadow" style="max-height:500px; object-fit:contain;">
                 <?php endif; ?>
             </div>
 

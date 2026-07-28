@@ -31,7 +31,7 @@ function is_active_page($page, $currentPage) {
                 <div class="index_section_top_announcements d-flex gap-4">
 
                     <span><i class="fa-regular fa-star text-warning me-1"></i> Expert Guidance</span>
-                    <span><i class="fa-regular fa-star text-warning me-1"></i> Timely Delivery</span>
+                    <span>  <img src="./assets/img/" alt=""> </i> Timely Delivery</span>
                 </div>
                 <div class="index_section_top_contact d-flex align-items-center gap-3">
                     <span><i class="fa-solid fa-phone me-1"></i> Call Us: +91 90594 58789</span>
@@ -77,9 +77,10 @@ function is_active_page($page, $currentPage) {
                         <ul class="navbar-menu navbar-nav mx-auto mb-2 mb-lg-0">
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('index.php', $currentPage); ?>" href="index.php">Home</a></li>
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('about.php', $currentPage); ?>" href="about.php">About</a></li>
-                            <li class="nav-item dropdown">
-                                <a class="nav-link dropdown-toggle <?php echo is_active_page('products.php', $currentPage); ?>" href="products.php" role="button" data-bs-toggle="dropdown">Products</a>
-                            </li>
+                            <!-- <li class="nav-item dropdown">
+                                <a class="nav-link  <?php echo is_active_page('products.php', $currentPage); ?>" href="products.php" role="button" data-bs-toggle="dropdown">Products</a>
+                            </li> -->
+                            <li class="nav-item"><a class="nav-link <?php echo is_active_page('Products.php', $currentPage); ?>" href="Products.php">Products</a></li>
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('brands.php', $currentPage); ?>" href="brands.php">Brands</a></li>
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('project.php', $currentPage); ?>" href="project.php">Projects</a></li>
                             <!-- <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li> -->

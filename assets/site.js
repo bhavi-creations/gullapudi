@@ -40,13 +40,35 @@ document.addEventListener('DOMContentLoaded', () => {
     applyFilter(buttons[0].dataset.filter || 'all');
   };
 
-  filterGrid({
-    buttonsSelector: '.brands_second_section_filter_btn',
-    itemSelector: '.brand_item',
-    categoryAttr: 'data-category',
-    hideClass: 'hide',
-    animateClass: 'fade-in',
-  });
+  const brandFilterButtons = Array.from(document.querySelectorAll('.brands_second_section_filter_btn'));
+  const brandItems = Array.from(document.querySelectorAll('.brand_item'));
+
+  const applyBrandFilter = (filter) => {
+    if (!brandItems.length) {
+      return;
+    }
+
+    brandItems.forEach((item) => {
+      const categories = (item.getAttribute('data-category') || '').split(/\s+/).filter(Boolean);
+      const shouldShow = filter === 'all' || categories.includes(filter);
+      item.classList.toggle('hide', !shouldShow);
+      item.classList.remove('fade-in');
+      if (shouldShow) {
+        requestAnimationFrame(() => item.classList.add('fade-in'));
+      }
+    });
+  };
+
+  if (brandFilterButtons.length && brandItems.length) {
+    brandFilterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const filter = button.dataset.filter || 'all';
+        setActiveButton(brandFilterButtons, button);
+        applyBrandFilter(filter);
+      });
+    });
+    applyBrandFilter('all');
+  }
 
   const projectButtons = Array.from(document.querySelectorAll('.project_second_section_filter_btn'));
   const projectItems = Array.from(document.querySelectorAll('.project_second_section_item'));
@@ -161,6 +183,15 @@ document.addEventListener('DOMContentLoaded', () => {
       },
     ];
 
+    let heroTimer = null;
+
+    const setActiveHeroControl = (index) => {
+      counterButtons.forEach((button) => button.classList.toggle('active', Number(button.dataset.slide) === index));
+      document.querySelectorAll('.index_section_mobile_dot').forEach((button) => {
+        button.classList.toggle('active', Number(button.dataset.slide) === index);
+      });
+    };
+
     const renderSlide = (index) => {
       const slide = slides[index];
       if (!slide) {
@@ -176,14 +207,53 @@ document.addEventListener('DOMContentLoaded', () => {
       if (heroPrimaryBtn) {
         heroPrimaryBtn.firstChild.nodeValue = `${slide.primary} `;
       }
-      counterButtons.forEach((button) => button.classList.toggle('active', Number(button.dataset.slide) === index));
+      setActiveHeroControl(index);
       hero.classList.add('hero-slide-active');
     };
 
+    const goToSlide = (index) => {
+      const normalized = (index + slides.length) % slides.length;
+      renderSlide(normalized);
+      if (heroTimer) {
+        window.clearInterval(heroTimer);
+      }
+      heroTimer = window.setInterval(() => {
+        const current = slides.findIndex((_, slideIndex) =>
+          counterButtons[slideIndex] && counterButtons[slideIndex].classList.contains('active')
+        );
+        renderSlide((current + 1) % slides.length);
+      }, 4500);
+    };
+
     counterButtons.forEach((button) => {
-      button.addEventListener('click', () => renderSlide(Number(button.dataset.slide) || 0));
+      button.addEventListener('click', () => goToSlide(Number(button.dataset.slide) || 0));
     });
 
-    renderSlide(0);
+    document.querySelectorAll('.index_section_mobile_dot').forEach((button) => {
+      button.addEventListener('click', () => goToSlide(Number(button.dataset.slide) || 0));
+    });
+
+    const prevButton = document.querySelector('[data-hero-prev]');
+    const nextButton = document.querySelector('[data-hero-next]');
+
+    if (prevButton) {
+      prevButton.addEventListener('click', () => {
+        const current = slides.findIndex((_, slideIndex) =>
+          counterButtons[slideIndex] && counterButtons[slideIndex].classList.contains('active')
+        );
+        goToSlide(current - 1);
+      });
+    }
+
+    if (nextButton) {
+      nextButton.addEventListener('click', () => {
+        const current = slides.findIndex((_, slideIndex) =>
+          counterButtons[slideIndex] && counterButtons[slideIndex].classList.contains('active')
+        );
+        goToSlide(current + 1);
+      });
+    }
+
+    goToSlide(0);
   }
 });

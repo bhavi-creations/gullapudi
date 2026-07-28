@@ -25,7 +25,7 @@
                 <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
                     <a href="index.html" class="text-white text-decoration-none">Home</a>
                     <span class="text-white opacity-50">&gt;</span>
-                    <span class="about_first_section_active_page fw-semibold">About Us</span>
+                    <span class="about_first_section_active_page fw-semibold">Contact us</span>
                 </div>
 
                 <!-- 3 Feature Badges with Dividers -->

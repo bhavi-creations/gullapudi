@@ -81,7 +81,7 @@
       <div class="brands_second_section_line_dec mx-auto mb-4"></div>
       
       <!-- Category Filter Tabs -->
-      <div class="d-flex flex-wrap justify-content-center align-items-center gap-2 gap-md-3 brands_second_section_filter_wrapper">
+      <div class="d-none d-md-flex flex-wrap justify-content-center align-items-center gap-2 gap-md-3 brands_second_section_filter_wrapper">
         <button class="brands_second_section_filter_btn active" data-filter="all">All Brands</button>
         <button class="brands_second_section_filter_btn" data-filter="plywood">Plywood</button>
         <button class="brands_second_section_filter_btn" data-filter="laminates">Laminates</button>
@@ -92,6 +92,10 @@
         <button class="brands_second_section_filter_btn" data-filter="doors">Doors</button>
         <button class="brands_second_section_filter_btn" data-filter="modular">Modular Solutions</button>
       </div>
+
+      <button type="button" class="btn brands_second_section_mobile_filter_btn d-md-none mt-3" data-bs-toggle="modal" data-bs-target="#brandsMobileFilterModal">
+        Filter Brands
+      </button>
     </div>
 
     <!-- Brands Grid -->
@@ -353,6 +357,30 @@
 
   </div>
 </section>
+
+<div class="modal fade" id="brandsMobileFilterModal" tabindex="-1" aria-labelledby="brandsMobileFilterModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content brands_second_section_mobile_modal">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold" id="brandsMobileFilterModalLabel">Select Brand Category</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body pt-0">
+        <div class="d-grid gap-2">
+          <button class="brands_second_section_filter_btn active w-100 text-start" data-filter="all" data-bs-dismiss="modal">All Brands</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="plywood" data-bs-dismiss="modal">Plywood</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="laminates" data-bs-dismiss="modal">Laminates</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="glass" data-bs-dismiss="modal">Glass</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="hardware" data-bs-dismiss="modal">Hardware</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="panels" data-bs-dismiss="modal">Panels</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="acp" data-bs-dismiss="modal">ACP & Sheets</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="doors" data-bs-dismiss="modal">Doors</button>
+          <button class="brands_second_section_filter_btn w-100 text-start" data-filter="modular" data-bs-dismiss="modal">Modular Solutions</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
 
 

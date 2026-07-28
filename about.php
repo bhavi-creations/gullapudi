@@ -2,120 +2,120 @@
 
 <!-- First Section: About Hero Banner -->
 <section class="about_first_section position-relative overflow-hidden">
-    <div class="container h-100">
-        <div class="row h-100 align-items-center position-relative z-2">
-            <div class="col-12 col-md-8 col-lg-6 py-5">
+  <div class="container h-100">
+    <div class="row h-100 align-items-center position-relative z-2">
+      <div class="col-12 col-md-8 col-lg-6 py-5">
 
-                <!-- Subtitle -->
-                <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">ABOUT US</span>
+        <!-- Subtitle -->
+        <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">ABOUT US</span>
 
-                <!-- Main Heading -->
-                <h1 class="about_first_section_title text-white fw-bold mb-3">
-                    Building Beautiful<br>Spaces With<br>Quality & Trust
-                </h1>
+        <!-- Main Heading -->
+        <h1 class="about_first_section_title text-white fw-bold mb-3">
+          Building Beautiful<br>Spaces With<br>Quality & Trust
+        </h1>
 
-                <!-- Paragraph Text -->
-                <p class="about_first_section_desc text-light opacity-75 mb-4">
-                    For over two decades, we have been the preferred destination for premium interior materials in Kakinada and across Andhra Pradesh.
-                </p>
+        <!-- Paragraph Text -->
+        <p class="about_first_section_desc text-light opacity-75 mb-4">
+          For over two decades, we have been the preferred destination for premium interior materials in Kakinada and across Andhra Pradesh.
+        </p>
 
-                <!-- Breadcrumb Links -->
-                <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
-                    <a href="index.html" class="text-white text-decoration-none">Home</a>
-                    <span class="text-white opacity-50">&gt;</span>
-                    <span class="about_first_section_active_page fw-semibold">About Us</span>
-                </div>
-
-            </div>
+        <!-- Breadcrumb Links -->
+        <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
+          <a href="index.html" class="text-white text-decoration-none">Home</a>
+          <span class="text-white opacity-50">&gt;</span>
+          <span class="about_first_section_active_page fw-semibold">About Us</span>
         </div>
-    </div>
 
-    <!-- Hero Background Image with Left Dark Gradient Overlay -->
-    <div class="about_first_section_bg position-absolute top-0 end-0 h-100 w-100">
-        <img src="./assets/img/4.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
-        <div class="about_first_section_overlay position-absolute top-0 start-0 w-100 h-100"></div>
+      </div>
     </div>
+  </div>
+
+  <!-- Hero Background Image with Left Dark Gradient Overlay -->
+  <div class="about_first_section_bg position-absolute top-0 end-0 h-100 w-100">
+    <img src="./assets/img/4.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
+    <div class="about_first_section_overlay position-absolute top-0 start-0 w-100 h-100"></div>
+  </div>
 </section>
 
 <!-- Second Section: Who We Are & Metrics -->
 <section class="about_second_section py-5">
-    <div class="container py-md-3">
-        <div class="row g-4 align-items-center">
+  <div class="container py-md-3">
+    <div class="row g-4 align-items-center">
 
-            <!-- Left Column: Content & CTA Button -->
-            <div class="col-12 col-lg-4">
-                <span class="about_second_section_subtitle text-uppercase fw-semibold mb-1 d-block">WHO WE ARE</span>
-                <h2 class="about_second_section_title fw-bold mb-3">
-                    Your Trusted Partner For Premium Interior Solutions
-                </h2>
+      <!-- Left Column: Content & CTA Button -->
+      <div class="col-12 col-lg-4">
+        <span class="about_second_section_subtitle text-uppercase fw-semibold mb-1 d-block">WHO WE ARE</span>
+        <h2 class="about_second_section_title fw-bold mb-3">
+          Your Trusted Partner For Premium Interior Solutions
+        </h2>
 
-                <p class="about_second_section_desc text-muted mb-3">
-                    Gullapudi Glass & Plywood Centre is Kakinada's most trusted name for premium plywood, laminates, veneers, toughened glass, hardware, ACP sheets, doors and modular solutions.
-                </p>
+        <p class="about_second_section_desc text-muted mb-3">
+          Gullapudi Glass & Plywood Centre is Kakinada's most trusted name for premium plywood, laminates, veneers, toughened glass, hardware, ACP sheets, doors and modular solutions.
+        </p>
 
-                <p class="about_second_section_desc text-muted mb-4">
-                    We partner with India's leading brands to deliver the best quality products, expert guidance and unmatched service to homeowners, architects, interior designers and builders.
-                </p>
+        <p class="about_second_section_desc text-muted mb-4">
+          We partner with India's leading brands to deliver the best quality products, expert guidance and unmatched service to homeowners, architects, interior designers and builders.
+        </p>
 
-                <a href="#" class="btn about_second_section_btn px-4 py-2 rounded-2 fw-semibold d-inline-flex align-items-center">
-                    Know More About Us <span class="ms-2">&rarr;</span>
-                </a>
-            </div>
+        <a href="#" class="btn about_second_section_btn px-4 py-2 rounded-2 fw-semibold d-inline-flex align-items-center">
+          Know More About Us <span class="ms-2">&rarr;</span>
+        </a>
+      </div>
 
-            <!-- Center Column: Store Front Image -->
-            <div class="col-12 col-lg-4">
-                <div class="about_second_section_img_box rounded-4 overflow-hidden shadow-sm">
-                    <img src="./assets/img/3.png" alt="Gullapudi Store Exterior" class="w-100 h-100 object-fit-cover">
-                </div>
-            </div>
-
-            <!-- Right Column: 2x2 Stats Grid with Divider Borders -->
-            <div class="col-12 col-lg-4">
-                <div class="about_second_section_stats_grid p-3">
-                    <div class="row g-0">
-
-                        <!-- Stat 1: Happy Customers -->
-                        <div class="col-6 p-3 text-center border-bottom border-end border-light-subtle">
-                            <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
-                                <i class="fas fa-users"></i>
-                            </div>
-                            <h3 class="about_second_section_stat_number fw-bold mb-0">5000+</h3>
-                            <small class="about_second_section_stat_label text-muted">Happy Customers</small>
-                        </div>
-
-                        <!-- Stat 2: Years Experience -->
-                        <div class="col-6 p-3 text-center border-bottom border-light-subtle">
-                            <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
-                                <i class="fas fa-shield-alt"></i>
-                            </div>
-                            <h3 class="about_second_section_stat_number fw-bold mb-0">20+</h3>
-                            <small class="about_second_section_stat_label text-muted">Years Experience</small>
-                        </div>
-
-                        <!-- Stat 3: Premium Brands -->
-                        <div class="col-6 p-3 text-center border-end border-light-subtle">
-                            <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
-                                <i class="fas fa-award"></i>
-                            </div>
-                            <h3 class="about_second_section_stat_number fw-bold mb-0">50+</h3>
-                            <small class="about_second_section_stat_label text-muted">Premium Brands</small>
-                        </div>
-
-                        <!-- Stat 4: Quality Assurance -->
-                        <div class="col-6 p-3 text-center">
-                            <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
-                                <i class="fas fa-thumbs-up"></i>
-                            </div>
-                            <h3 class="about_second_section_stat_number fw-bold mb-0">100%</h3>
-                            <small class="about_second_section_stat_label text-muted">Quality Assurance</small>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-
+      <!-- Center Column: Store Front Image -->
+      <div class="col-12 col-lg-4">
+        <div class="about_second_section_img_box rounded-4 overflow-hidden shadow-sm">
+          <img src="./assets/img/3.png" alt="Gullapudi Store Exterior" class="w-100 h-100 object-fit-cover">
         </div>
+      </div>
+
+      <!-- Right Column: 2x2 Stats Grid with Divider Borders -->
+      <div class="col-12 col-lg-4">
+        <div class="about_second_section_stats_grid p-3">
+          <div class="row g-0">
+
+            <!-- Stat 1: Happy Customers -->
+            <div class="col-6 p-3 text-center border-bottom border-end border-light-subtle">
+              <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
+                <i class="fas fa-users"></i>
+              </div>
+              <h3 class="about_second_section_stat_number fw-bold mb-0">5000+</h3>
+              <small class="about_second_section_stat_label text-muted">Happy Customers</small>
+            </div>
+
+            <!-- Stat 2: Years Experience -->
+            <div class="col-6 p-3 text-center border-bottom border-light-subtle">
+              <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3 class="about_second_section_stat_number fw-bold mb-0">20+</h3>
+              <small class="about_second_section_stat_label text-muted">Years Experience</small>
+            </div>
+
+            <!-- Stat 3: Premium Brands -->
+            <div class="col-6 p-3 text-center border-end border-light-subtle">
+              <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
+                <i class="fas fa-award"></i>
+              </div>
+              <h3 class="about_second_section_stat_number fw-bold mb-0">50+</h3>
+              <small class="about_second_section_stat_label text-muted">Premium Brands</small>
+            </div>
+
+            <!-- Stat 4: Quality Assurance -->
+            <div class="col-6 p-3 text-center">
+              <div class="about_second_section_icon_circle mx-auto mb-2 d-flex align-items-center justify-content-center">
+                <i class="fas fa-thumbs-up"></i>
+              </div>
+              <h3 class="about_second_section_stat_number fw-bold mb-0">100%</h3>
+              <small class="about_second_section_stat_label text-muted">Quality Assurance</small>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
     </div>
+  </div>
 </section>
 
 <!-- Third Section: Mission, Vision & Values -->
@@ -123,7 +123,7 @@
   <div class="container">
     <div class="about_third_section_card bg-white-cream rounded-4 p-4 p-md-5 shadow-sm">
       <div class="row g-4 align-items-stretch">
-        
+
         <!-- Our Mission -->
         <div class="col-12 col-md-4 text-center about_third_section_col border-end-md">
           <div class="about_third_section_icon mb-3 mx-auto">
@@ -194,7 +194,7 @@
 <!-- Fourth Section: Our Journey Timeline -->
 <section class="about_fouth_section py-5">
   <div class="container">
-    
+
     <!-- Section Header -->
     <div class="text-center mb-5">
       <span class="about_fouth_section_subtitle text-uppercase fw-semibold">OUR JOURNEY</span>
@@ -203,12 +203,12 @@
 
     <!-- Timeline Wrapper -->
     <div class="about_fouth_section_timeline_wrapper position-relative">
-      
+
       <!-- Connecting Line with Nodes -->
       <div class="about_fouth_section_line d-none d-lg-block"></div>
 
       <div class="row g-4 justify-content-center text-center position-relative z-2">
-        
+
         <!-- Timeline Item 1: 2002 -->
         <div class="col-12 col-sm-6 col-lg-custom-5">
           <div class="about_fouth_section_item">
@@ -290,18 +290,18 @@
 <section class="about_fifth_section">
   <div class="container-fluid p-0">
     <div class="row g-0 align-items-stretch">
-      
+
       <!-- Left Side: Dark Green Content Area -->
       <div class="col-12 col-lg-5 col-xl-4 about_fifth_section_content p-4 p-md-5 d-flex flex-column justify-content-center">
-        
+
         <!-- Subtitle -->
         <span class="about_fifth_section_subtitle text-uppercase fw-semibold mb-2 d-block">WHY CHOOSE US</span>
-        
+
         <!-- Main Heading -->
         <h2 class="about_fifth_section_title text-white fw-bold mb-3">
           Experience. Expertise.<br>Excellence.
         </h2>
-        
+
         <!-- Description -->
         <p class="about_fifth_section_desc text-light opacity-85 mb-4">
           We don't just sell products, we provide complete solutions for your dream spaces. From selecting the right material to delivery and installation - we are with you at every step.
@@ -309,7 +309,7 @@
 
         <!-- Features Grid (2 Columns) -->
         <div class="row g-3 about_fifth_section_features">
-          
+
           <!-- Feature 1 -->
           <div class="col-12 col-sm-6">
             <div class="d-flex align-items-center">
@@ -378,7 +378,7 @@
   <div class="container">
     <div class="about_sixth_section_card bg-white rounded-4 p-4 shadow-sm border">
       <div class="row g-4 align-items-center">
-        
+
         <!-- Visit Our Store -->
         <div class="col-12 col-sm-6 col-lg-3 about_sixth_section_col">
           <div class="d-flex align-items-start">

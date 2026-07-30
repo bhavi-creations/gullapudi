@@ -49,6 +49,25 @@
     }
     .gollapudi_glass .filter-card .filter-item:hover { background: #f8f9fa; padding-left: 6px; }
     .gollapudi_glass .filter-card .filter-item.active { color: var(--secondary); font-weight: 500; }
+    .gollapudi_glass .filter-card .filter-item.disabled { opacity: 0.45; pointer-events: none; }
+    .gollapudi_glass .filter-card .filter-item .filter-count { color: #7a8794; }
+    .gollapudi_glass .mobile-category-select {
+      border-radius: 999px;
+      border: 1px solid #dbe3eb;
+      box-shadow: var(--card-shadow);
+      padding: 0.75rem 1rem;
+    }
+    .gollapudi_glass .filter-mobile-toggle {
+      background: #fff;
+      border: 1px solid #eaedf2;
+      color: var(--primary);
+      border-radius: 12px;
+      box-shadow: var(--card-shadow);
+      font-weight: 600;
+      padding: 12px 16px;
+    }
+    .gollapudi_glass .filter-mobile-toggle .toggle-icon { transition: transform 0.2s ease; }
+    .gollapudi_glass .filter-mobile-toggle[aria-expanded="true"] .toggle-icon { transform: rotate(180deg); }
     .gollapudi_glass .filter-card .filter-item:last-child { border-bottom: 0; }
     .gollapudi_glass .price-range { background: #f4f6fa; border-radius: 30px; padding: 6px 16px; font-weight: 500; font-size: 14px; }
 
@@ -140,7 +159,7 @@
 
   <!-- Categories (horizontal scroll - clickable) -->
   <div class="container">
-    <div class="categories-scroll" id="categoryFilters">
+    <div class="categories-scroll d-none d-md-flex" id="categoryFilters">
       <span class="badge-cat active" data-category="all">All</span>
       <span class="badge-cat" data-category="plywood">Plywood</span>
       <span class="badge-cat" data-category="laminates">Laminates</span>
@@ -154,6 +173,23 @@
       <span class="badge-cat" data-category="decorative">Decorative Panels</span>
       <span class="badge-cat" data-category="toughened">Toughened Glass</span>
     </div>
+    <div class="d-md-none mt-3">
+      <label for="mobileCategorySelect" class="form-label small fw-semibold mb-1">Browse by category</label>
+      <select id="mobileCategorySelect" class="form-select mobile-category-select">
+        <option value="all" selected>All</option>
+        <option value="plywood">Plywood</option>
+        <option value="laminates">Laminates</option>
+        <option value="glass">Glass</option>
+        <option value="acp">ACP Sheets</option>
+        <option value="veneers">Veneers</option>
+        <option value="doors">Doors</option>
+        <option value="hardware">Hardware</option>
+        <option value="kitchen">Modular Kitchen</option>
+        <option value="wardrobe">Wardrobe Solutions</option>
+        <option value="decorative">Decorative Panels</option>
+        <option value="toughened">Toughened Glass</option>
+      </select>
+    </div>
   </div>
 
   <!-- Main Content -->
@@ -162,43 +198,49 @@
 
       <!-- Filter sidebar -->
       <div class="col-lg-3">
+        <div class="d-lg-none mb-3">
+          <button class="btn filter-mobile-toggle w-100 d-flex align-items-center justify-content-between" type="button" data-bs-toggle="collapse" data-bs-target="#filterSidebarCollapse" aria-expanded="false" aria-controls="filterSidebarCollapse">
+            <span><i class="fas fa-sliders-h me-2"></i>Filter By</span>
+            <i class="fas fa-chevron-down toggle-icon"></i>
+          </button>
+        </div>
+        <div class="collapse d-lg-block" id="filterSidebarCollapse">
         <div class="filter-card">
           <h5 class="fw-bold mb-3"><i class="fas fa-sliders-h me-2"></i>Filter By</h5>
 
           <h6>BRAND <i class="fas fa-plus float-end"></i></h6>
-          <div class="filter-item" data-filter="brand" data-value="centuryply">CenturyPly <span>(32)</span></div>
-          <div class="filter-item" data-filter="brand" data-value="greenply">GreenPly <span>(18)</span></div>
-          <div class="filter-item" data-filter="brand" data-value="archidply">Archidply <span>(9)</span></div>
+          <div class="filter-item" data-filter="brand" data-value="centuryply"><span class="filter-label">CenturyPly</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="brand" data-value="greenply"><span class="filter-label">GreenPly</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="brand" data-value="archidply"><span class="filter-label">Archidply</span> <span class="filter-count">(0)</span></div>
 
           <h6>THICKNESS <i class="fas fa-plus float-end"></i></h6>
-          <div class="filter-item" data-filter="thickness" data-value="6mm">6 mm <span>(12)</span></div>
-          <div class="filter-item" data-filter="thickness" data-value="8mm">8 mm <span>(21)</span></div>
-          <div class="filter-item" data-filter="thickness" data-value="18mm">18 mm <span>(43)</span></div>
+          <div class="filter-item" data-filter="thickness" data-value="6mm"><span class="filter-label">6 mm</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="thickness" data-value="8mm"><span class="filter-label">8 mm</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="thickness" data-value="18mm"><span class="filter-label">18 mm</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="thickness" data-value="30mm"><span class="filter-label">30 mm</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="thickness" data-value="35mm"><span class="filter-label">35 mm</span> <span class="filter-count">(0)</span></div>
 
           <h6>TYPE <i class="fas fa-plus float-end"></i></h6>
-          <div class="filter-item" data-filter="type" data-value="plywood">Plywood <span>(28)</span></div>
-          <div class="filter-item" data-filter="type" data-value="laminates">Laminates <span>(15)</span></div>
-          <div class="filter-item" data-filter="type" data-value="glass">Glass <span>(10)</span></div>
-
-          <h6>GRADE <i class="fas fa-plus float-end"></i></h6>
-          <div class="filter-item" data-filter="grade" data-value="bwp">BWP <span>(19)</span></div>
-          <div class="filter-item" data-filter="grade" data-value="mr">MR <span>(31)</span></div>
+          <div class="filter-item" data-filter="type" data-value="plywood"><span class="filter-label">Plywood</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="type" data-value="laminates"><span class="filter-label">Laminates</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="type" data-value="glass"><span class="filter-label">Glass</span> <span class="filter-count">(0)</span></div>
 
           <h6>FINISH <i class="fas fa-plus float-end"></i></h6>
-          <div class="filter-item" data-filter="finish" data-value="glossy">Glossy <span>(22)</span></div>
-          <div class="filter-item" data-filter="finish" data-value="matte">Matte <span>(18)</span></div>
+          <div class="filter-item" data-filter="finish" data-value="glossy"><span class="filter-label">Glossy</span> <span class="filter-count">(0)</span></div>
+          <div class="filter-item" data-filter="finish" data-value="matte"><span class="filter-label">Matte</span> <span class="filter-count">(0)</span></div>
 
           <div class="mt-3 pt-2">
             <div class="d-flex justify-content-between align-items-center">
               <span class="price-range">₹500 – ₹5000+</span>
               <span class="text-muted small">Apply</span>
             </div>
-            <button class="btn btn-danger w-100 mt-3 rounded-pill" id="applyFiltersBtn"><i class="fas fa-filter me-2"></i>Apply Filters</button>
-            <button class="btn btn-outline-secondary w-100 mt-2 rounded-pill" id="resetFiltersBtn">Reset Filters</button>
+            <button class="btn btn-danger w-100 mt-3 rounded-pill" id="applyFiltersBtn" type="button"><i class="fas fa-filter me-2"></i>Apply Filters</button>
+            <button class="btn btn-outline-secondary w-100 mt-2 rounded-pill" id="resetFiltersBtn" type="button">Reset Filters</button>
           </div>
         </div>
+        </div>
 
-        <div class="mt-4 p-3 bg-white rounded-3 border">
+        <div class="mt-4 p-3 bg-white rounded-3 border d-none d-lg-block">
           <h6 class="fw-bold">Our Trusted Brands</h6>
           <div class="d-flex flex-wrap gap-2 mt-2">
             <span class="badge bg-light text-dark border">CenturyPly</span>
@@ -361,6 +403,7 @@
   const grid = document.getElementById('productGrid');
   const countSpan = document.getElementById('productCount');
   const categoryChips = document.querySelectorAll('#categoryFilters .badge-cat');
+  const mobileCategorySelect = document.getElementById('mobileCategorySelect');
   const filterItems = document.querySelectorAll('.filter-item');
   const applyBtn = document.getElementById('applyFiltersBtn');
   const resetBtn = document.getElementById('resetFiltersBtn');
@@ -368,8 +411,24 @@
 
   // State
   let activeCategory = 'all';
-  let activeFilters = { brand: null, thickness: null, type: null, grade: null, finish: null };
+  let activeFilters = { brand: null, thickness: null, type: null, finish: null };
   let currentProducts = [...products];
+
+  function getFilteredProducts(excludeFilterType = null) {
+    let filtered = [...products];
+
+    if (activeCategory !== 'all') {
+      filtered = filtered.filter(p => p.category === activeCategory);
+    }
+
+    Object.entries(activeFilters).forEach(([filterType, value]) => {
+      if (value && filterType !== excludeFilterType) {
+        filtered = filtered.filter(p => p[filterType] === value);
+      }
+    });
+
+    return filtered;
+  }
 
   // ----- Render function -----
   function renderProducts(productList) {
@@ -396,34 +455,12 @@
       `;
     });
     grid.innerHTML = html;
-    countSpan.textContent = `Showing 1-${Math.min(productList.length, 12)} of ${productList.length} products`;
+    countSpan.textContent = `Showing ${productList.length} product${productList.length === 1 ? '' : 's'}`;
   }
 
   // ----- Filter logic -----
   function applyFilters() {
-    let filtered = [...products];
-
-    // Category filter
-    if (activeCategory !== 'all') {
-      filtered = filtered.filter(p => p.category === activeCategory);
-    }
-
-    // Sidebar filters
-    if (activeFilters.brand) {
-      filtered = filtered.filter(p => p.brand === activeFilters.brand);
-    }
-    if (activeFilters.thickness) {
-      filtered = filtered.filter(p => p.thickness === activeFilters.thickness);
-    }
-    if (activeFilters.type) {
-      filtered = filtered.filter(p => p.type === activeFilters.type);
-    }
-    if (activeFilters.grade) {
-      filtered = filtered.filter(p => p.grade === activeFilters.grade);
-    }
-    if (activeFilters.finish) {
-      filtered = filtered.filter(p => p.finish === activeFilters.finish);
-    }
+    let filtered = getFilteredProducts();
 
     // Sort
     const sortVal = sortSelect.value;
@@ -443,12 +480,22 @@
       chip.classList.toggle('active', chip.dataset.category === activeCategory);
     });
 
+    if (mobileCategorySelect) {
+      mobileCategorySelect.value = activeCategory;
+    }
+
     // Sidebar filter items
     filterItems.forEach(item => {
       const filterType = item.dataset.filter;
       const value = item.dataset.value;
       const isActive = activeFilters[filterType] === value;
       item.classList.toggle('active', isActive);
+      const matchingCount = getFilteredProducts(filterType).filter(p => p[filterType] === value).length;
+      item.classList.toggle('disabled', matchingCount === 0 && !isActive);
+      const countNode = item.querySelector('.filter-count');
+      if (countNode) {
+        countNode.textContent = `(${matchingCount})`;
+      }
     });
   }
 
@@ -462,6 +509,13 @@
     });
   });
 
+  if (mobileCategorySelect) {
+    mobileCategorySelect.addEventListener('change', function() {
+      activeCategory = this.value;
+      applyFilters();
+    });
+  }
+
   // Sidebar filter items (toggle)
   filterItems.forEach(item => {
     item.addEventListener('click', function() {
@@ -473,8 +527,7 @@
       } else {
         activeFilters[filterType] = value;
       }
-      // Update UI (highlight) but don't auto-apply, wait for Apply button
-      updateFilterUI();
+      applyFilters();
     });
   });
 
@@ -486,7 +539,7 @@
   // Reset Filters button
   resetBtn.addEventListener('click', function() {
     activeCategory = 'all';
-    activeFilters = { brand: null, thickness: null, type: null, grade: null, finish: null };
+    activeFilters = { brand: null, thickness: null, type: null, finish: null };
     sortSelect.value = 'default';
     applyFilters();
   });

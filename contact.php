@@ -61,7 +61,7 @@
 
     <!-- Hero Background Image with Left Dark Gradient Overlay -->
     <div class="about_first_section_bg position-absolute top-0 end-0 h-100 w-100">
-        <img src="./assets/img/4.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
+        <img src="./assets/img/new 1.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
         <div class="about_first_section_overlay position-absolute top-0 start-0 w-100 h-100"></div>
     </div>
 </section>

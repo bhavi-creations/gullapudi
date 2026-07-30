@@ -156,7 +156,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroTag = document.querySelector('.index_section_sub_tag');
   const heroImage = document.querySelector('.index_section_image_wrapper img');
   const counterButtons = Array.from(document.querySelectorAll('.index_section_slider_counter [data-slide]'));
+  const heroPreviewButtons = Array.from(document.querySelectorAll('.index_section_hero_preview [data-slide]'));
   const heroPrimaryBtn = document.querySelector('.index_section_primary_btn');
+  const heroSecondaryBtn = document.querySelector('.index_section_secondary_btn');
 
   if (hero && heroTitle && heroDesc && heroTag && heroImage && counterButtons.length) {
     const slides = [
@@ -165,29 +167,40 @@ document.addEventListener('DOMContentLoaded', () => {
         title: 'Premium Glass,<br>Plywood &amp;<br>Interior Solutions',
         desc: "Explore a wide range of premium plywood, laminates, designer glass, hardware, doors and modular solutions from India's most trusted brands.",
         image: './assets/img/3.png',
+        alt: 'Gullapudi showroom exterior',
         primary: 'Explore Products',
+        secondary: 'Get Quote',
       },
       {
-        tag: 'DESIGN THAT LASTS. QUALITY THAT SHOWS.',
-        title: 'Elegant Surfaces,<br>Trusted Brands &amp;<br>Modern Finishes',
-        desc: 'From statement-making laminates to dependable hardware, we help you build spaces that feel refined, durable and complete.',
-        image: './assets/img/4.png',
-        primary: 'View Collections',
+        tag: 'KITCHEN DESIGNS. SMART STORAGE.',
+        title: 'Modular Kitchens<br>Built For<br>Everyday Living',
+        desc: 'Stylish modular kitchen ideas with durable finishes, smart storage and layouts that keep daily life simple.',
+        image: './assets/img/kitchen.png',
+        alt: 'Modular kitchen interior',
+        primary: 'View Kitchen',
+        secondary: 'See Details',
       },
       {
-        tag: 'CRAFTED FOR EVERY CORNER.',
-        title: 'Interior Materials<br>Chosen For<br>Beautiful Living',
-        desc: 'Discover the right materials for kitchens, wardrobes, offices and living spaces with guidance that keeps the process simple.',
-        image: './assets/img/2.png',
-        primary: 'Get Quote',
+        tag: 'GLASS & HARDWARE. CLEAN FINISHES.',
+        title: 'Glass, Hardware<br>&amp;<br>Finishing Touches',
+        desc: 'From toughened glass to reliable hardware, add the small details that make a space feel complete.',
+        image: './assets/img/7.png',
+        alt: 'Glass and hardware display',
+        primary: 'View Range',
+        secondary: 'Learn More',
       },
     ];
 
     let heroTimer = null;
+    let currentSlide = 0;
 
     const setActiveHeroControl = (index) => {
+      currentSlide = index;
       counterButtons.forEach((button) => button.classList.toggle('active', Number(button.dataset.slide) === index));
       document.querySelectorAll('.index_section_mobile_dot').forEach((button) => {
+        button.classList.toggle('active', Number(button.dataset.slide) === index);
+      });
+      heroPreviewButtons.forEach((button) => {
         button.classList.toggle('active', Number(button.dataset.slide) === index);
       });
     };
@@ -204,8 +217,12 @@ document.addEventListener('DOMContentLoaded', () => {
       heroTitle.innerHTML = slide.title;
       heroDesc.textContent = slide.desc;
       heroImage.src = slide.image;
+      heroImage.alt = slide.alt || slide.tag;
       if (heroPrimaryBtn) {
-        heroPrimaryBtn.firstChild.nodeValue = `${slide.primary} `;
+        heroPrimaryBtn.innerHTML = `${slide.primary} <i class="fa-solid fa-arrow-right ms-2"></i>`;
+      }
+      if (heroSecondaryBtn) {
+        heroSecondaryBtn.textContent = slide.secondary || 'Get Quote';
       }
       setActiveHeroControl(index);
       hero.classList.add('hero-slide-active');
@@ -218,14 +235,15 @@ document.addEventListener('DOMContentLoaded', () => {
         window.clearInterval(heroTimer);
       }
       heroTimer = window.setInterval(() => {
-        const current = slides.findIndex((_, slideIndex) =>
-          counterButtons[slideIndex] && counterButtons[slideIndex].classList.contains('active')
-        );
-        renderSlide((current + 1) % slides.length);
+        renderSlide((currentSlide + 1) % slides.length);
       }, 4500);
     };
 
     counterButtons.forEach((button) => {
+      button.addEventListener('click', () => goToSlide(Number(button.dataset.slide) || 0));
+    });
+
+    heroPreviewButtons.forEach((button) => {
       button.addEventListener('click', () => goToSlide(Number(button.dataset.slide) || 0));
     });
 
@@ -238,19 +256,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (prevButton) {
       prevButton.addEventListener('click', () => {
-        const current = slides.findIndex((_, slideIndex) =>
-          counterButtons[slideIndex] && counterButtons[slideIndex].classList.contains('active')
-        );
-        goToSlide(current - 1);
+        goToSlide(currentSlide - 1);
       });
     }
 
     if (nextButton) {
       nextButton.addEventListener('click', () => {
-        const current = slides.findIndex((_, slideIndex) =>
-          counterButtons[slideIndex] && counterButtons[slideIndex].classList.contains('active')
-        );
-        goToSlide(current + 1);
+        goToSlide(currentSlide + 1);
       });
     }
 

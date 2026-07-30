@@ -73,7 +73,7 @@
 
                     <div class="d-flex align-items-start gap-2">
                         <i class="fas fa-map-marker-alt about_footer_section_contact_icon mt-1"></i>
-                        <span>Door No. 2-7-9/1, Near RTC Complex, Main Road, Kakinada - 533001, Andhra Pradesh, India.</span>
+                        <span>Temple St, opposite Canara Bank, Kakinada, Andhra Pradesh 533001</span>
                     </div>
 
                     <div class="d-flex align-items-center gap-2">
@@ -94,8 +94,8 @@
                     <div class="d-flex align-items-start gap-2 mt-1">
                         <i class="far fa-clock about_footer_section_contact_icon mt-1"></i>
                         <div>
-                            <div>Mon - Sat: 9:00 AM - 8:00 PM</div>
-                            <div>Sunday: 10:00 AM - 2:00 PM</div>
+                            <div>Mon - Sat: 9:00 AM - 9:00 PM</div>
+                            <div>Sunday: close</div>
                         </div>
                     </div>
 

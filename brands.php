@@ -6,62 +6,62 @@
 <section class="about_first_section position-relative overflow-hidden">
     <div class="container h-100">
         <div class="row h-100 align-items-center position-relative z-2">
-            <div class="col-12 col-md-8 col-lg-6 py-5">
+          <div class="col-12 col-md-8 col-lg-6 py-5">
 
-                <!-- Subtitle -->
-                <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">BRANDS US</span>
+    <!-- Subtitle -->
+    <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">AUTHORIZED BRANDS</span>
 
-                <!-- Main Heading -->
-                <h1 class="about_first_section_title text-white fw-bold mb-3">
-                  Lorem ipsum 
-                </h1>
+    <!-- Main Heading -->
+    <h1 class="about_first_section_title text-white fw-bold mb-3">
+        Premium Plywood & Interior Solutions
+    </h1>
 
-                <!-- Paragraph Text -->
-                <p class="about_first_section_desc text-light opacity-75 mb-4">
-                 dolor sit, amet consectetur adipisicing elit. Cumque accusantium quas iusto optio voluptate error nihil consequatur laudantium quo assumenda quis modi, harum facere, dicta vel soluta, nesciunt natus non!
-                </p>
+    <!-- Paragraph Text -->
+    <p class="about_first_section_desc text-light opacity-75 mb-4">
+        We partner with India's most trusted brands like CenturyPly, Greenply, Merino, and Greenlam to bring you high-grade plywood, designer laminates, veneers, and hardware for long-lasting interiors.
+    </p>
 
-                <!-- Breadcrumb Links -->
-                <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
-                    <a href="index.html" class="text-white text-decoration-none">Home</a>
-                    <span class="text-white opacity-50">&gt;</span>
-                    <span class="about_first_section_active_page fw-semibold">Brands</span>
-                </div>
+    <!-- Breadcrumb Links -->
+    <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
+        <a href="index.html" class="text-white text-decoration-none">Home</a>
+        <span class="text-white opacity-50">&gt;</span>
+        <span class="about_first_section_active_page fw-semibold">Brands</span>
+    </div>
 
-                <!-- 3 Feature Badges with Dividers -->
-                <div class="d-flex align-items-center gap-3 gap-md-4 pt-4 contact_first_section_features">
+    <!-- 3 Feature Badges with Dividers -->
+    <div class="d-flex align-items-center gap-3 gap-md-4 pt-4 contact_first_section_features">
 
-                    <!-- Feature 1 -->
-                    <div class="d-flex align-items-center gap-2">
-                        <span class="contact_first_section_icon"><i class="far fa-user"></i></span>
-                        <span class="contact_first_section_feat_text fw-bold">Expert Guidance</span>
-                    </div>
+        <!-- Feature 1 -->
+        <div class="d-flex align-items-center gap-2">
+            <span class="contact_first_section_icon"><i class="far fa-user"></i></span>
+            <span class="contact_first_section_feat_text fw-bold">Expert Guidance</span>
+        </div>
 
-                    <div class="contact_first_section_divider"></div>
+        <div class="contact_first_section_divider"></div>
 
-                    <!-- Feature 2 -->
-                    <div class="d-flex align-items-center gap-2">
-                        <span class="contact_first_section_icon"><i class="fas fa-shield-alt"></i></span>
-                        <span class="contact_first_section_feat_text fw-bold">Quality Assurance</span>
-                    </div>
+        <!-- Feature 2 -->
+        <div class="d-flex align-items-center gap-2">
+            <span class="contact_first_section_icon"><i class="fas fa-shield-alt"></i></span>
+            <span class="contact_first_section_feat_text fw-bold">Quality Assurance</span>
+        </div>
 
-                    <div class="contact_first_section_divider"></div>
+        <div class="contact_first_section_divider"></div>
 
-                    <!-- Feature 3 -->
-                    <div class="d-flex align-items-center gap-2">
-                        <span class="contact_first_section_icon"><i class="fas fa-headset"></i></span>
-                        <span class="contact_first_section_feat_text fw-bold">Quick Response</span>
-                    </div>
+        <!-- Feature 3 -->
+        <div class="d-flex align-items-center gap-2">
+            <span class="contact_first_section_icon"><i class="fas fa-headset"></i></span>
+            <span class="contact_first_section_feat_text fw-bold">Quick Response</span>
+        </div>
 
-                </div>
+    </div>
 
-            </div>
+</div>
         </div>
     </div>
 
     <!-- Hero Background Image with Left Dark Gradient Overlay -->
     <div class="about_first_section_bg position-absolute top-0 end-0 h-100 w-100">
-        <img src="./assets/img/4.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
+        <img src="./assets/img/new 3.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
         <div class="about_first_section_overlay position-absolute top-0 start-0 w-100 h-100"></div>
     </div>
 </section>

@@ -94,7 +94,7 @@
                     <ul class="footer_contact_list list-unstyled mb-4">
                         <li class="d-flex align-items-center mb-2">
                             <span class="footer_contact_icon me-2">📍</span>
-                            <span class="footer_contact_text">Kakinada, Andhra Pradesh</span>
+                            <span class="footer_contact_text">Temple St, opposite Canara Bank, Kakinada, Andhra Pradesh 533001</span>
                         </li>
                         <li class="d-flex align-items-center mb-2">
                             <span class="footer_contact_icon me-2">📞</span>

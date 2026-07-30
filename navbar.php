@@ -90,8 +90,8 @@ function is_active_page($page, $currentPage) {
 
                         <div class="d-flex align-items-center gap-3">
                             <!-- <button class="index_section_search_btn"><i class="fa-solid fa-magnifying-glass"></i></button> -->
-                            <a href="#" class="index_section_quote_btn">Get Quote</a>
-                            <a href="#" class="index_section_whatsapp_btn"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="tel:9036456788" class="index_section_quote_btn">9036456788</a>
+                            <a href="https://wa.me/919036456788" class="index_section_whatsapp_btn"><i class="fa-brands fa-whatsapp"></i></a>
                         </div>
                     </div>
                 </div>

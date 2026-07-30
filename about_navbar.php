@@ -130,17 +130,25 @@
                         </button> -->
 
                         <!-- Get Quote CTA Button -->
-                        <a href="#" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
-                            <span>Get Quote</span>
+                        <!-- <a href="#" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
+                            <span> 90364 56788</span>
                             <span class="about_navbar_section_btn_icon rounded-circle d-flex align-items-center justify-content-center">
                                 <i class="fas fa-arrow-right"></i>
                             </span>
-                        </a>
+                        </a> -->
+
+
+                        <a href="tel:9036456788" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
+    <span>90364 56788</span>
+    <span class="about_navbar_section_btn_icon rounded-circle d-flex align-items-center justify-content-center">
+        <i class="fas fa-arrow-right"></i>
+    </span>
+</a>
 
                         <!-- WhatsApp Icon Button -->
-                        <a href="https://wa.me/919036456788" target="_blank" class="about_navbar_section_whatsapp_btn text-decoration-none d-flex align-items-center justify-content-center" aria-label="WhatsApp">
+                        <!-- <a href="https://wa.me/919036456788" target="_blank" class="about_navbar_section_whatsapp_btn text-decoration-none d-flex align-items-center justify-content-center" aria-label="WhatsApp">
                             <i class="fab fa-whatsapp"></i>
-                        </a>
+                        </a> -->
 
                     </div>
 

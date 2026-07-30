@@ -114,61 +114,68 @@ $serviceIcons = [
 <section class="about_first_section position-relative overflow-hidden">
     <div class="container h-100">
         <div class="row h-100 align-items-center position-relative z-2">
-            <div class="col-12 col-md-8 col-lg-6 py-5">
+           <div class="col-12 col-md-8 col-lg-6 py-5">
 
-                <!-- Subtitle -->
-                <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">Blogs US</span>
+    <!-- Subtitle -->
+    <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">Our Blog</span>
 
-                <!-- Main Heading -->
-                <h1 class="about_first_section_title text-white fw-bold mb-3">
-                    Lorem ipsum
-                </h1>
+    <!-- Main Heading -->
+    <h1 class="about_first_section_title text-white fw-bold mb-3">
+        Latest Blogs & Insights
+    </h1>
 
-                <!-- Paragraph Text -->
-                <p class="about_first_section_desc text-light opacity-75 mb-4">
-                    dolor sit amet consectetur adipisicing elit. Quibusdam libero obcaecati, veniam ad distinctio fuga odit nesciunt soluta, totam maxime mollitia aliquid esse molestias ullam eaque dicta, excepturi accusamus quia? </p>
+    <!-- Paragraph Text -->
+    <p class="about_first_section_desc text-light opacity-75 mb-4">
+        Stay updated with the latest industry trends, expert tips, practical guides, and valuable insights. Explore our blog to discover informative articles that help you make smarter decisions and stay ahead.
+    </p>
 
-                <!-- Breadcrumb Links -->
-                <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
-                    <a href="index.php" class="text-white text-decoration-none">Home</a>
-                    <span class="text-white opacity-50">&gt;</span>
-                    <span class="about_first_section_active_page fw-semibold">Blogs</span>
-                </div>
+    <!-- Breadcrumb Links -->
+    <div class="about_first_section_breadcrumb d-flex align-items-center gap-2 fs-6">
+        <a href="index.php" class="text-white text-decoration-none">Home</a>
+        <span class="text-white opacity-50">&gt;</span>
+        <span class="about_first_section_active_page fw-semibold">Blogs</span>
+    </div>
 
-                <!-- 3 Feature Badges with Dividers -->
-                <div class="d-flex align-items-center gap-3 gap-md-4 pt-4 contact_first_section_features">
+    <!-- Feature Badges -->
+    <div class="d-flex align-items-center gap-3 gap-md-4 pt-4 contact_first_section_features">
 
-                    <!-- Feature 1 -->
-                    <div class="d-flex align-items-center gap-2">
-                        <span class="contact_first_section_icon"><i class="far fa-user"></i></span>
-                        <span class="contact_first_section_feat_text fw-bold">Expert Guidance</span>
-                    </div>
+        <!-- Feature 1 -->
+        <div class="d-flex align-items-center gap-2">
+            <span class="contact_first_section_icon">
+                <i class="fas fa-newspaper"></i>
+            </span>
+            <span class="contact_first_section_feat_text fw-bold">Latest Articles</span>
+        </div>
 
-                    <div class="contact_first_section_divider"></div>
+        <div class="contact_first_section_divider"></div>
 
-                    <!-- Feature 2 -->
-                    <div class="d-flex align-items-center gap-2">
-                        <span class="contact_first_section_icon"><i class="fas fa-shield-alt"></i></span>
-                        <span class="contact_first_section_feat_text fw-bold">Quality Assurance</span>
-                    </div>
+        <!-- Feature 2 -->
+        <div class="d-flex align-items-center gap-2">
+            <span class="contact_first_section_icon">
+                <i class="fas fa-lightbulb"></i>
+            </span>
+            <span class="contact_first_section_feat_text fw-bold">Expert Insights</span>
+        </div>
 
-                    <div class="contact_first_section_divider"></div>
+        <div class="contact_first_section_divider"></div>
 
-                    <!-- Feature 3 -->
-                    <div class="d-flex align-items-center gap-2">
-                        <span class="contact_first_section_icon"><i class="fas fa-headset"></i></span>
-                        <span class="contact_first_section_feat_text fw-bold">Quick Response</span>
-                    </div>
+        <!-- Feature 3 -->
+        <div class="d-flex align-items-center gap-2">
+            <span class="contact_first_section_icon">
+                <i class="fas fa-book-open"></i>
+            </span>
+            <span class="contact_first_section_feat_text fw-bold">Helpful Guides</span>
+        </div>
 
-                </div>
+    </div>
 
-            </div>
+</div>
         </div>
     </div>
 
     <!-- Hero Background Image with Left Dark Gradient Overlay -->
     <div class="about_first_section_bg position-absolute top-0 end-0 h-100 w-100">
-        <img src="./assets/img/4.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
+        <img src="./assets/img/new 4.png" alt="Gullapudi Showroom Interior" class="w-100 h-100 object-fit-cover">
         <div class="about_first_section_overlay position-absolute top-0 start-0 w-100 h-100"></div>
     </div>
 </section>

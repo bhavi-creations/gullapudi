@@ -5,7 +5,7 @@
 
     <!-- Background Image Overlay Container -->
     <div class="project_first_section_bg position-absolute top-0 start-0 w-100 h-100">
-        <img src="./assets/img/4.png" alt="Luxury Living Room Interior" class="w-100 h-100 object-fit-cover">
+        <img src="./assets/img/new 3.png" alt="Luxury Living Room Interior" class="w-100 h-100 object-fit-cover">
         <!-- Dark Gradient Overlay for perfect text contrast -->
         <div class="project_first_section_overlay position-absolute top-0 start-0 w-100 h-100"></div>
     </div>

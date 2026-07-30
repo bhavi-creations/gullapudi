@@ -85,6 +85,48 @@ $latestBlogResult = $conn->query($latestBlogSql);
             </button>
         </div>
 
+        <!-- Hero Slide Previews -->
+        <div class="col-12 index_section_hero_preview mt-4">
+            <div class="row g-3 g-lg-4">
+                <div class="col-12 col-md-4 d-flex">
+                    <button type="button" class="index_section_hero_preview_card active w-100" data-slide="0">
+                        <div class="index_section_hero_preview_media">
+                            <img src="./assets/img/3.png" alt="Showroom exterior preview" class="img-fluid">
+                        </div>
+                        <div class="index_section_hero_preview_copy">
+                            <span class="index_section_hero_preview_index">01</span>
+                            <h6>Premium Showroom</h6>
+                            <p>Premium materials and trusted brands.</p>
+                        </div>
+                    </button>
+                </div>
+                <div class="col-12 col-md-4 d-flex">
+                    <button type="button" class="index_section_hero_preview_card w-100" data-slide="1">
+                        <div class="index_section_hero_preview_media">
+                            <img src="./assets/img/kitchen.png" alt="Kitchen preview" class="img-fluid">
+                        </div>
+                        <div class="index_section_hero_preview_copy">
+                            <span class="index_section_hero_preview_index">02</span>
+                            <h6>Kitchen Ideas</h6>
+                            <p>Warm storage and smart layouts.</p>
+                        </div>
+                    </button>
+                </div>
+                <div class="col-12 col-md-4 d-flex">
+                    <button type="button" class="index_section_hero_preview_card w-100" data-slide="2">
+                        <div class="index_section_hero_preview_media">
+                            <img src="./assets/img/7.png" alt="Glass and hardware preview" class="img-fluid">
+                        </div>
+                        <div class="index_section_hero_preview_copy">
+                            <span class="index_section_hero_preview_index">03</span>
+                            <h6>Glass & Hardware</h6>
+                            <p>Details that complete the look.</p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
     </div>
 </div>
 
@@ -1077,7 +1119,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/phone.png" alt="Call Us" class="img-fluid">
                             </div>
-                            <div>
+                            <div class="mt-2">
                                 <h6 class="index_eleven_section_label text-uppercase fw-bold mb-1">CALL US</h6>
                                 <p class="index_eleven_section_text text-muted mb-0">
                                     +91 90854 56789<br>
@@ -1093,7 +1135,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/email.png" alt="Email Us" class="img-fluid">
                             </div>
-                            <div>
+                            <div class="mt-2">
                                 <h6 class="index_eleven_section_label text-uppercase fw-bold mb-1">EMAIL US</h6>
                                 <p class="index_eleven_section_text text-muted mb-0">
                                     info@gullapudiglass.com<br>
@@ -1109,11 +1151,11 @@ $latestBlogResult = $conn->query($latestBlogSql);
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/working-time.png" alt="Working Hours" class="img-fluid">
                             </div>
-                            <div>
+                            <div class="mt-2">
                                 <h6 class="index_eleven_section_label text-uppercase fw-bold mb-1">WORKING HOURS</h6>
                                 <p class="index_eleven_section_text text-muted mb-0">
-                                    Mon - Sat: 9:00 AM - 8:00 PM<br>
-                                    Sunday: 10:00 AM - 2:00 PM
+                                    Mon - Sat: 9:00 AM - 9:00 PM<br>
+                                    Sunday: Close
                                 </p>
                             </div>
                         </div>
@@ -1126,13 +1168,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
             
             <!-- Right Side: Interactive Google Map Container -->
             <div class="col-12 col-lg-4 position-relative min-vh-25">
-                <iframe
-                    class="w-100 h-100 border-0 index_eleven_section_map_frame"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3815.654271921074!2d82.2350!3d16.9850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDU5JzA2LjAiTiA4MsKwMTQnMDYuMCJF!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
-                    allowfullscreen=""
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
+               <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7633.083808143748!2d82.231996!3d16.947874400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3827e14e85c86f%3A0xe4eef40b4f89d304!2sGullapudi%20Glass%20%26%20Plywood%20Centre!5e0!3m2!1sen!2sin!4v1785413391312!5m2!1sen!2sin" width="600" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
                 <!-- Custom Map Location Overlay Badge -->
                 <div class="index_eleven_section_map_badge position-absolute bg-white rounded-3 shadow-sm px-3 py-2 d-flex align-items-center">

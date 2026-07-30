@@ -47,22 +47,22 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore Designs
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-pencil-ruler"></i> Custom Estimate
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1558882224-dda166733046?w=800&h=600&fit=crop&crop=center&auto=format"
-                        alt="Luxury glass sliding wardrobe with LED internal lighting" />
+                        src="./assets/img/Wardrobe Solutions.png"
+                        alt="Luxury glass sliding wardrobe with LED internal lighting" class="img-fluid">
 
                     <!-- corner accent -->
                     <div class="corner-accent">

@@ -48,21 +48,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore Laminates
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-book-open"></i> Texture Catalogue
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/designer-s2.png"
                         alt="Luxury kitchen cabinet and wardrobe with Century Designer Laminates" />
 
                     <!-- corner accent -->

@@ -151,6 +151,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
 
             <!-- Card 1: Plywood -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="ply-wood.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/123.png" class=" img-fluid         card-img-top object-fit-cover" alt="Plywood" style="height: 200px;">
@@ -163,10 +164,12 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 2: Laminates -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="designer-laminates.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/laminatyed.png" class="card-img-top object-fit-cover" alt="Laminates">
@@ -179,10 +182,12 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 3: Glass -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="designer-glass.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/glass.png" class="card-img-top object-fit-cover" alt="Glass">
@@ -195,10 +200,12 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 4: ACP Sheets -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="acp-sheets.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/acp.png" class="card-img-top object-fit-cover" alt="ACP Sheets">
@@ -211,26 +218,30 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 5: Hardware -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="premium-hardware.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/hardware.png" class="card-img-top object-fit-cover" alt="Hardware">
-                        <div class="index_third_section_badge_icon rounded-circle position-absolute start-50 translate-middle-x">
+                        <!-- <div class="index_third_section_badge_icon rounded-circle position-absolute start-50 translate-middle-x">
                             <img src="hardware_logo.png" alt="Hardware Logo" class="img-fluid">
-                        </div>
+                        </div> -->
                     </div>
                     <div class="card-body text-center pt-4 pb-3">
                         <h5 class="index_third_section_card_title fw-bold fs-6 mb-2">Hardware</h5>
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 6: Doors -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="flush-doors.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/door.png" class="card-img-top object-fit-cover" alt="Doors">
@@ -243,26 +254,30 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 7: Modular Kitchen -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="modular-kitchens.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/kitchern_1.png" class="card-img-top object-fit-cover" alt="Modular Kitchen">
-                        <div class="index_third_section_badge_icon rounded-circle position-absolute start-50 translate-middle-x">
+                        <!-- <div class="index_third_section_badge_icon rounded-circle position-absolute start-50 translate-middle-x">
                             <img src="kitchen_logo.png" alt="Modular Kitchen Logo" class="img-fluid">
-                        </div>
+                        </div> -->
                     </div>
                     <div class="card-body text-center pt-4 pb-3">
                         <h5 class="index_third_section_card_title fw-bold fs-6 mb-2">Modular Kitchen</h5>
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Card 8: Wardrobe Solutions -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom mb-3">
+                <a href="wardrobe-solutions.php">
                 <div class="index_third_section_card card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
                     <div class="index_third_section_img_box position-relative">
                         <img src="./assets/img/Wardrobe Solutions.png" class="card-img-top object-fit-cover" alt="Wardrobe Solutions">
@@ -275,6 +290,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <a href="#" class="index_third_section_link text-decoration-none">&rarr;</a>
                     </div>
                 </div>
+                </a>
             </div>
 
         </div>
@@ -290,7 +306,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
             <!-- Left Column: Store Image -->
             <div class="col-12 col-lg-5">
                 <div class="index_fourth_section_img_wrapper rounded-4 overflow-hidden">
-                    <img src="./assets/img/7.png" alt="Gullapudi Glass & Plywood Centre" class="img-fluid w-100 object-fit-cover">
+                    <img src="./assets/img/3.png" alt="Gullapudi Glass & Plywood Centre" class="img-fluid w-100 object-fit-cover">
                 </div>
             </div>
 
@@ -322,7 +338,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         </li>
                     </ul>
 
-                    <a href="#" class="btn index_fourth_section_btn px-4 py-2 rounded-2">
+                    <a href="about.php" class="btn index_fourth_section_btn px-4 py-2 rounded-2">
                         Know More About Us <span class="ms-2">&rarr;</span>
                     </a>
                 </div>
@@ -731,8 +747,9 @@ $latestBlogResult = $conn->query($latestBlogSql);
 
             <!-- Project Card 1: Luxury Villa -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom-5">
+                <a href="project.php">
                 <div class="index_eight_section_card position-relative rounded-4 overflow-hidden">
-                    <img src="./assets/img/2.png" class="w-100 h-100 object-fit-cover" alt="Luxury Villa">
+                    <img src="./assets/img/villa_interior.png" class=" w-100 h-100  img-fluid object-fit-cover" alt="Luxury Villa" >
                     <div class="index_eight_section_card_overlay p-3 d-flex justify-content-between align-items-end">
                         <div>
                             <h6 class="text-white fw-bold mb-0">Luxury Villa</h6>
@@ -741,12 +758,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <span class="index_eight_section_arrow">&rarr;</span>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Project Card 2: Modern Apartment -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom-5">
+                <a href="project.php">
                 <div class="index_eight_section_card position-relative rounded-4 overflow-hidden">
-                    <img src="./assets/img/2.png" class="w-100 h-100 object-fit-cover" alt="Modern Apartment">
+                    <img src="./assets/img/apartment-interior.png" class="w-100 h-100 object-fit-cover" alt="Modern Apartment">
                     <div class="index_eight_section_card_overlay p-3 d-flex justify-content-between align-items-end">
                         <div>
                             <h6 class="text-white fw-bold mb-0">Modern Apartment</h6>
@@ -755,12 +774,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <span class="index_eight_section_arrow">&rarr;</span>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Project Card 3: Corporate Office -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom-5">
+                <a href="project.php">
                 <div class="index_eight_section_card position-relative rounded-4 overflow-hidden">
-                    <img src="./assets/img/2.png" class="w-100 h-100 object-fit-cover" alt="Corporate Office">
+                    <img src="./assets/img/office-receiption.png" class="w-100 h-100 object-fit-cover" alt="Corporate Office">
                     <div class="index_eight_section_card_overlay p-3 d-flex justify-content-between align-items-end">
                         <div>
                             <h6 class="text-white fw-bold mb-0">Corporate Office</h6>
@@ -769,12 +790,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <span class="index_eight_section_arrow">&rarr;</span>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Project Card 4: Hotel Interior -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom-5">
+                <a href="project.php">
                 <div class="index_eight_section_card position-relative rounded-4 overflow-hidden">
-                    <img src="./assets/img/2.png" class="w-100 h-100 object-fit-cover" alt="Hotel Interior">
+                    <img src="./assets/img/hotel-room-interior.png" class="w-100 h-100 object-fit-cover" alt="Hotel Interior">
                     <div class="index_eight_section_card_overlay p-3 d-flex justify-content-between align-items-end">
                         <div>
                             <h6 class="text-white fw-bold mb-0">Hotel Interior</h6>
@@ -783,12 +806,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <span class="index_eight_section_arrow">&rarr;</span>
                     </div>
                 </div>
+                </a>
             </div>
 
             <!-- Project Card 5: Restaurant Interior -->
             <div class="col-12 col-sm-6 col-md-4 col-lg-custom-5">
+                <a href="project.php">
                 <div class="index_eight_section_card position-relative rounded-4 overflow-hidden">
-                    <img src="./assets/img/2.png" class="w-100 h-100 object-fit-cover" alt="Restaurant Interior">
+                    <img src="./assets/img/residential.png" class="w-100 h-100 object-fit-cover" alt="Restaurant Interior">
                     <div class="index_eight_section_card_overlay p-3 d-flex justify-content-between align-items-end">
                         <div>
                             <h6 class="text-white fw-bold mb-0">Restaurant Interior</h6>
@@ -797,6 +822,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         <span class="index_eight_section_arrow">&rarr;</span>
                     </div>
                 </div>
+                </a>
             </div>
 
         </div>
@@ -1029,7 +1055,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                 <div class="row g-4 align-items-center">
 
                     <!-- Visit Our Store -->
-                    <div class="col-12 col-sm-6 col-md-3">
+                    <!-- <div class="col-12 col-sm-6 col-md-3">
                         <div class=" align-items-start">
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/location.png" alt="Location" class="img-fluid">
@@ -1037,16 +1063,16 @@ $latestBlogResult = $conn->query($latestBlogSql);
                             <div>
                                 <h6 class="index_eleven_section_label text-uppercase fw-bold mb-1">VISIT OUR STORE</h6>
                                 <p class="index_eleven_section_text text-muted mb-0">
-                                    Door No: 2-7-18/1, Near RTC Complex,<br>
+                                    Door No: 2-7-18/1, Near RTC Complex,
                                     Main Road, Kakinada - 533001,<br>
                                     Andhra Pradesh, India
                                 </p>
                             </div>
                         </div>
-                    </div>
+                    </div> -->
 
                     <!-- Call Us -->
-                    <div class="col-12 col-sm-6 col-md-3">
+                    <div class="col-12 col-sm-6 col-md-4">
                         <div class=" align-items-start">
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/phone.png" alt="Call Us" class="img-fluid">
@@ -1062,7 +1088,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                     </div>
 
                     <!-- Email Us -->
-                    <div class="col-12 col-sm-6 col-md-3">
+                    <div class="col-12 col-sm-6 col-md-4">
                         <div class=" align-items-start">
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/email.png" alt="Email Us" class="img-fluid">
@@ -1078,7 +1104,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                     </div>
 
                     <!-- Working Hours -->
-                    <div class="col-12 col-sm-6 col-md-3">
+                    <div class="col-12 col-sm-6 col-md-4">
                         <div class="align-items-start">
                             <div class="index_eleven_section_icon me-3">
                                 <img src="./assets/img/working-time.png" alt="Working Hours" class="img-fluid">
@@ -1096,6 +1122,8 @@ $latestBlogResult = $conn->query($latestBlogSql);
                 </div>
             </div>
 
+
+            
             <!-- Right Side: Interactive Google Map Container -->
             <div class="col-12 col-lg-4 position-relative min-vh-25">
                 <iframe

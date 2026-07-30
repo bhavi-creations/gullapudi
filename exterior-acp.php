@@ -46,21 +46,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Exterior Finishes
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-download"></i> Facade Catalogue
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/exterior-acp-s11.png"
                         alt="Modern architectural commercial building facade using exterior ACP sheets" />
 
                     <!-- corner accent -->

@@ -43,14 +43,14 @@
             <div class="col-lg-2 col-md-6 col-6">
                 <h6 class="about_footer_section_title fw-bold text-uppercase mb-3">Our Products</h6>
                 <ul class="list-unstyled about_footer_section_links mb-0">
-                    <li><a href="#">Plywood</a></li>
-                    <li><a href="#">Laminates</a></li>
-                    <li><a href="#">Glass</a></li>
-                    <li><a href="#">ACP Sheets</a></li>
-                    <li><a href="#">Veneers</a></li>
-                    <li><a href="#">Hardware</a></li>
-                    <li><a href="#">Doors</a></li>
-                    <li><a href="#">Modular Kitchen</a></li>
+                    <li><a href="ply-wood.php">Plywood</a></li>
+                    <li><a href="designer-laminates.php">Laminates</a></li>
+                    <li><a href="designer-glass.php">Glass</a></li>
+                    <li><a href="acp-sheets.php">ACP Sheets</a></li>
+                    <li><a href="natural-veneers.php">Veneers</a></li>
+                    <li><a href="premium-hardware.php">Hardware</a></li>
+                    <li><a href="flush-doors.php">Doors</a></li>
+                    <li><a href="modular-kitchens.php">Modular Kitchen</a></li>
                 </ul>
             </div>
 
@@ -58,11 +58,11 @@
             <div class="col-lg-2 col-md-6">
                 <h6 class="about_footer_section_title fw-bold text-uppercase mb-3">Help & Support</h6>
                 <ul class="list-unstyled about_footer_section_links mb-0">
-                    <li><a href="#">FAQs</a></li>
-                    <li><a href="#">Delivery Info</a></li>
-                    <li><a href="#">Return Policy</a></li>
-                    <li><a href="#">Terms & Conditions</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="faq.php">FAQs</a></li>
+                    <!-- <li><a href="#">Delivery Info</a></li> -->
+                    <!-- <li><a href="#">Return Policy</a></li> -->
+                    <li><a href="terms.php">Terms & Conditions</a></li>
+                    <li><a href="privacy.php">Privacy Policy</a></li>
                 </ul>
             </div>
 
@@ -122,5 +122,6 @@
     </a>
 </footer>
 
-<script src="./assets/site.js"></script>
+<!-- <script src="./assets/site.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

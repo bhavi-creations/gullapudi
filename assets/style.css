@@ -100,7 +100,7 @@ a{
     color: #222 !important;
     font-weight: 500;
     font-size: 14px;
-    padding: 0 12px !important;
+    padding: 8px 12px !important;
 }
 
 .index_section_navbar .nav-link.active {
@@ -3471,3 +3471,99 @@ a.footer_contact_text:hover {
         font-size: 0.85rem;
     }
 }
+
+
+
+/* faq question secction  */
+ 
+
+  /* Custom FAQ Section Design */
+  .faq_section {
+    background-color: var(--index-bg-dark);
+    color: var(--index-white);
+    padding: 80px 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+  }
+
+  .faq_section .faq-badge {
+    background-color: rgba(197, 160, 89, 0.12);
+    color: var(--index-gold-accent);
+    border: 1px solid var(--index-gold-accent);
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .faq_section .faq-title {
+    color: var(--index-white);
+  }
+
+  .faq_section .faq-subtitle {
+    color: var(--index-text-muted);
+  }
+
+  /* Accordion Custom Styling */
+  .faq_section .custom-accordion .accordion-item {
+    background-color: var(--index-primary-green);
+    border: 1px solid rgba(197, 160, 89, 0.25);
+    border-radius: 12px !important;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .faq_section .custom-accordion .accordion-item:hover {
+    border-color: var(--index-gold-accent);
+    box-shadow: 0 8px 25px rgba(197, 160, 89, 0.15);
+    transform: translateY(-2px);
+  }
+
+  .faq_section .custom-accordion .accordion-button {
+    background-color: var(--index-primary-green);
+    color: var(--index-white);
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 1.25rem 1.5rem;
+    box-shadow: none;
+    border: none;
+  }
+
+  .faq_section .custom-accordion .accordion-button:not(.collapsed) {
+    background-color: rgba(197, 160, 89, 0.08);
+    color: var(--index-gold-accent);
+  }
+
+  /* Accordion Arrow Custom Color (Gold tone) */
+  .faq_section .custom-accordion .accordion-button::after {
+    filter: invert(72%) sepia(35%) saturate(543%) hue-rotate(5deg) brightness(91%) contrast(85%);
+    transition: transform 0.3s ease;
+  }
+
+  .faq_section .custom-accordion .faq-number {
+    color: var(--index-gold-accent);
+    font-weight: 700;
+    font-size: 1.1rem;
+    min-width: 35px;
+  }
+
+  .faq_section .custom-accordion .accordion-body {
+    color: var(--index-text-muted);
+    background-color: var(--index-primary-green);
+    border-top: 1px solid rgba(197, 160, 89, 0.15);
+    padding: 1.25rem 1.5rem 1.5rem 3.5rem;
+    line-height: 1.7;
+    font-size: 0.98rem;
+  }
+
+  .faq_section .custom-accordion .accordion-body strong {
+    color: var(--index-white);
+  }
+
+  .faq_section .custom-accordion .accordion-body ul {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+  }
+
+  .faq_section .custom-accordion .accordion-body li {
+    margin-bottom: 0.4rem;
+  }

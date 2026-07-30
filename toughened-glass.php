@@ -46,21 +46,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore Glass Types
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-calculator"></i> Get Custom Quote
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/oughened-glass-s3.png"
                         alt="Modern interior with toughened glass partitions and railings" />
 
                     <!-- corner accent -->

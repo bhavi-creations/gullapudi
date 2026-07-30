@@ -47,21 +47,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore Products
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-layer-group"></i> View Catalogue
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/plywood-s1.png"
                         alt="Modern luxury interior made with Century Plywood" />
 
                     <!-- corner accent -->

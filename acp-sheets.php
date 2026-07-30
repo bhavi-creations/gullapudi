@@ -46,21 +46,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore ACP Series
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-swatchbook"></i> Color Shade Card
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/acp-sheet-s4.png"
                         alt="Modern building facade with Aluminium Composite Panel ACP cladding" />
 
                     <!-- corner accent -->

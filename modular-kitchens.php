@@ -49,21 +49,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore Kitchen Layouts
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-drafting-compass"></i> Book Free Design
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/kitchen-s8.png"
                         alt="Luxury modern modular kitchen design with island counter" />
 
                     <!-- corner accent -->

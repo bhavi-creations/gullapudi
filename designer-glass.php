@@ -47,21 +47,21 @@
                     </li>
                 </ul>
 
-                <div class="btn-group-premium">
+                <!-- <div class="btn-group-premium">
                     <a href="#" class="btn-primary-custom">
                         <i class="fas fa-arrow-right"></i> Explore Patterns
                     </a>
                     <a href="#" class="btn-outline-custom">
                         <i class="fas fa-images"></i> Design Gallery
                     </a>
-                </div>
+                </div> -->
             </div>
 
             <!-- RIGHT: image -->
             <div class="col-lg-6">
                 <div class="image-wrapper">
                     <img
-                        src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=800&h=600&fit=crop&crop=center&auto=format"
+                        src="./assets/img/design-glass-s12.png"
                         alt="Modern luxury interior with frosted and lacquered designer glass partitions" />
 
                     <!-- corner accent -->

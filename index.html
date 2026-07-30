@@ -79,7 +79,9 @@
     .gollapudi_glass .product-card .product-img { 
       background: #f4f7fc; border-radius: 10px; height: 120px; 
       display: flex; align-items: center; justify-content: center; color: #6c7a8a; font-size: 38px; 
+      overflow: hidden;
     }
+    .gollapudi_glass .product-card .product-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .gollapudi_glass .product-card h5 { font-weight: 600; font-size: 17px; margin-top: 12px; }
     .gollapudi_glass .product-card .specs { font-size: 13px; color: #4a5a6e; }
     .gollapudi_glass .product-card .specs i { margin-right: 4px; color: var(--secondary); }
@@ -378,7 +380,7 @@
 <script>
 (function() {
   // ----- Product Data (with categories & filter attributes) -----
-  const products = [
+  const rawProducts = [
     { id: 1, name: 'CenturyPly Premium Plywood', category: 'plywood', brand: 'centuryply', thickness: '18mm', type: 'plywood', grade: 'bwp', finish: 'matte', price: 1200, rating: 4.5, icon: 'fa-wood', specs: 'BWP Grade · 18mm, 18mm, 18mm, 18mm' },
     { id: 2, name: 'Designer Laminates', category: 'laminates', brand: 'greenply', thickness: '18mm', type: 'laminates', grade: 'mr', finish: 'glossy', price: 850, rating: 4.3, icon: 'fa-palette', specs: 'Wide Range · 18mm, 18mm, 18mm, 18mm' },
     { id: 3, name: 'Toughened Glass', category: 'toughened', brand: 'archidply', thickness: '6mm', type: 'glass', grade: 'mr', finish: 'glossy', price: 950, rating: 4.6, icon: 'fa-glass-whiskey', specs: 'Strong & Durable · 6mm, 6mm, 6mm, 6mm' },
@@ -398,6 +400,32 @@
     { id: 17, name: 'Solid Flush Doors', category: 'doors', brand: 'greenply', thickness: '35mm', type: 'plywood', grade: 'bwp', finish: 'matte', price: 2100, rating: 4.7, icon: 'fa-door-open', specs: 'Solid Core · 35mm, 35mm' },
     { id: 18, name: 'Hardware Accessories', category: 'hardware', brand: 'archidply', thickness: '8mm', type: 'glass', grade: 'mr', finish: 'glossy', price: 550, rating: 4.0, icon: 'fa-tools', specs: 'Handles, Hinges, Channels' },
   ];
+
+  const productImages = {
+    1: 'assets/img/plywood_12.png',
+    2: 'assets/img/laminates_12.png',
+    3: 'assets/img/toughened-glass_12.png',
+    4: 'assets/img/acp_sheets_12.png',
+    5: 'assets/img/natural-veeners_12.png',
+    6: 'assets/img/flush-doors_12.png',
+    7: 'assets/img/premium-hardware_12.png',
+    8: 'assets/img/modular-kitchen_12.png',
+    9: 'assets/img/wardrobe-solutions_12.png',
+    10: 'assets/img/decorative-panels_12.png',
+    11: 'assets/img/exterior-acp_12.png',
+    12: 'assets/img/glass-design_12.png',
+    13: 'assets/img/plywood_12.png',
+    14: 'assets/img/laminates_12.png',
+    15: 'assets/img/toughened-glass_12.png',
+    16: 'assets/img/natural-veeners_12.png',
+    17: 'assets/img/flush-doors_12.png',
+    18: 'assets/img/premium-hardware_12.png',
+  };
+
+  const products = rawProducts.map((product) => ({
+    ...product,
+    image: productImages[product.id] || '',
+  }));
 
   // DOM refs
   const grid = document.getElementById('productGrid');
@@ -440,10 +468,13 @@
     let html = '';
     productList.forEach(p => {
       const stars = '★'.repeat(Math.floor(p.rating)) + '☆'.repeat(5 - Math.floor(p.rating));
+      const mediaMarkup = p.image
+        ? `<img src="${p.image}" alt="${p.name}" loading="lazy" />`
+        : `<i class="fas ${p.icon}"></i>`;
       html += `
         <div class="col-md-6 col-xl-4">
           <div class="product-card">
-            <div class="product-img"><i class="fas ${p.icon}"></i></div>
+            <div class="product-img">${mediaMarkup}</div>
             <h5>${p.name}</h5>
             <div class="specs"><i class="fas fa-tag"></i> ${p.specs}</div>
             <div class="d-flex justify-content-between align-items-center mt-2">

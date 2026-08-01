@@ -59,6 +59,9 @@
                 </span>
                 <i class="fas fa-chevron-right text-gold small"></i>
               </button>
+              <button type="button" data-filter="plywood" class="project_filter_section_cat_item d-flex align-items-center gap-2 p-2 rounded-2 text-decoration-none text-dark border-0 w-100 bg-transparent">
+                <i class="fas fa-layer-group"></i> <span>Plywood</span>
+              </button>
               <button type="button" data-filter="laminates" class="project_filter_section_cat_item d-flex align-items-center gap-2 p-2 rounded-2 text-decoration-none text-dark border-0 w-100 bg-transparent">
                 <i class="fas fa-square"></i> <span>Laminates</span>
               </button>

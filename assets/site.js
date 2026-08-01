@@ -3,6 +3,53 @@ document.addEventListener('DOMContentLoaded', () => {
     buttons.forEach((button) => button.classList.toggle('active', button === activeButton));
   };
 
+  const indexNavbar = document.getElementById('indexNavbar');
+  const indexNavbarToggler = document.querySelector('.index_section_navbar .navbar-toggler');
+
+  if (indexNavbar && indexNavbarToggler) {
+    const setNavbarExpanded = (expanded) => {
+      indexNavbarToggler.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    };
+
+    const showNavbar = () => {
+      if (window.bootstrap && window.bootstrap.Collapse) {
+        window.bootstrap.Collapse.getOrCreateInstance(indexNavbar, { toggle: false }).show();
+      } else {
+        indexNavbar.classList.add('show');
+      }
+      setNavbarExpanded(true);
+    };
+
+    const hideNavbar = () => {
+      if (window.bootstrap && window.bootstrap.Collapse) {
+        window.bootstrap.Collapse.getOrCreateInstance(indexNavbar, { toggle: false }).hide();
+      } else {
+        indexNavbar.classList.remove('show');
+      }
+      setNavbarExpanded(false);
+    };
+
+    indexNavbarToggler.addEventListener('click', (event) => {
+      event.preventDefault();
+      if (indexNavbar.classList.contains('show')) {
+        hideNavbar();
+      } else {
+        showNavbar();
+      }
+    });
+
+    indexNavbar.querySelectorAll('.nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (window.matchMedia('(max-width: 991px)').matches) {
+          hideNavbar();
+        }
+      });
+    });
+
+    indexNavbar.addEventListener('shown.bs.collapse', () => setNavbarExpanded(true));
+    indexNavbar.addEventListener('hidden.bs.collapse', () => setNavbarExpanded(false));
+  }
+
   const filterGrid = ({ buttonsSelector, itemSelector, categoryAttr, hideClass, animateClass, extraShow }) => {
     const buttons = Array.from(document.querySelectorAll(buttonsSelector));
     const items = Array.from(document.querySelectorAll(itemSelector));

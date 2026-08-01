@@ -59,7 +59,7 @@ function is_active_page($page, $currentPage) {
 
         <!-- Floating Navbar Card -->
         <div class="container position-relative">
-            <nav class="index_section_navbar navbar navbar-expand-lg">
+            <nav class="index_section_navbar navbar navbar-expand-lg navbar-light">
                 <div class="container-fluid px-4">
                     <a class="navbar-brand index_section_brand d-flex align-items-center gap-2" href="#">
                         <div class="index_section_logo_icon">G</div>
@@ -69,7 +69,7 @@ function is_active_page($page, $currentPage) {
                         </div>
                     </a>
 
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#indexNavbar">
+                    <button class="navbar-toggler" type="button" aria-controls="indexNavbar" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon"></span>
                     </button>
 

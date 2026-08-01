@@ -6,9 +6,9 @@ if ($_SERVER['SERVER_NAME'] == 'localhost') {
     $pass = "";
     $db = "appledental";
 } else {
-    $user = "";
-    $pass = "";
-    $db = "";
+    $user = "bhavicreations";
+    $pass = "d8Az75YlgmyBnVM";
+    $db = "plywood";
 }
 
 try {

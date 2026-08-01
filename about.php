@@ -57,9 +57,9 @@
           We partner with India's leading brands to deliver the best quality products, expert guidance and unmatched service to homeowners, architects, interior designers and builders.
         </p>
 
-        <a href="#" class="btn about_second_section_btn px-4 py-2 rounded-2 fw-semibold d-inline-flex align-items-center">
+        <!-- <a href="#" class="btn about_second_section_btn px-4 py-2 rounded-2 fw-semibold d-inline-flex align-items-center">
           Know More About Us <span class="ms-2">&rarr;</span>
-        </a>
+        </a> -->
       </div>
 
       <!-- Center Column: Store Front Image -->
@@ -365,7 +365,7 @@
       <!-- Right Side: Luxury Interior Showcase Image -->
       <div class="col-12 col-lg-7 col-xl-8 about_fifth_section_img_col">
         <div class="h-100 w-100">
-          <img src="./assets/img/4.png" alt="Luxury Interior Kitchen & Dining" class="img-fluid w-100 h-100 object-fit-cover">
+          <img src="./assets/img/new 4.png" alt="Luxury Interior Kitchen & Dining" class="img-fluid w-100 h-100 object-fit-cover">
         </div>
       </div>
 

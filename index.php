@@ -33,8 +33,8 @@ $latestBlogResult = $conn->query($latestBlogSql);
                 </p>
 
                 <div class="index_section_btn_group d-flex gap-3">
-                    <a href="#" class="index_section_primary_btn">Explore Products <i class="fa-solid fa-arrow-right ms-2"></i></a>
-                    <a href="#" class="index_section_secondary_btn">Get Quote</a>
+                    <a href="products.php" class="index_section_primary_btn">Explore Products <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    <!-- <a href="#" class="index_section_secondary_btn">Get Quote</a> -->
                 </div>
 
                 <div class="index_section_trust_badges d-flex gap-4 mt-5">
@@ -86,7 +86,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
         </div>
 
         <!-- Hero Slide Previews -->
-        <div class="col-12 index_section_hero_preview mt-4">
+        <!-- <div class="col-12 index_section_hero_preview mt-4">
             <div class="row g-3 g-lg-4">
                 <div class="col-12 col-md-4 d-flex">
                     <button type="button" class="index_section_hero_preview_card active w-100" data-slide="0">
@@ -125,7 +125,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                     </button>
                 </div>
             </div>
-        </div>
+        </div> -->
 
     </div>
 </div>
@@ -923,14 +923,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="index_nine_section_stars text-warning fs-6">★ ★ ★ ★ ★</div>
-                                        <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon">
+                                        <!-- <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon"> -->
                                     </div>
                                     <p class="index_nine_section_text text-muted mb-4">
                                         Excellent collection and quality products. Staff is very cooperative and helped us choose the best materials for our home.
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center">
-                                    <img src="user_ramesh.jpg" alt="Ramesh Kumar" class="rounded-circle me-3 index_nine_section_avatar">
+                                    <!-- <img src="user_ramesh.jpg" alt="Ramesh Kumar" class="rounded-circle me-3 index_nine_section_avatar"> -->
                                     <div>
                                         <h6 class="fw-bold mb-0 index_nine_section_user_name">Ramesh Kumar</h6>
                                         <small class="text-muted">Kakinada</small>
@@ -945,14 +945,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="index_nine_section_stars text-warning fs-6">★ ★ ★ ★ ★</div>
-                                        <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon">
+                                        <!-- <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon"> -->
                                     </div>
                                     <p class="index_nine_section_text text-muted mb-4">
                                         Very good experience! Wide range of products and best prices. Installation team was also professional.
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center">
-                                    <img src="user_sneha.jpg" alt="Sneha Priya" class="rounded-circle me-3 index_nine_section_avatar">
+                                    <!-- <img src="user_sneha.jpg" alt="Sneha Priya" class="rounded-circle me-3 index_nine_section_avatar"> -->
                                     <div>
                                         <h6 class="fw-bold mb-0 index_nine_section_user_name">Sneha Priya</h6>
                                         <small class="text-muted">Interior Designer</small>
@@ -967,14 +967,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="index_nine_section_stars text-warning fs-6">★ ★ ★ ★ ★</div>
-                                        <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon">
+                                        <!-- <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon"> -->
                                     </div>
                                     <p class="index_nine_section_text text-muted mb-4">
                                         One step solution for all interior materials. Highly recommended for quality and service.
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center">
-                                    <img src="user_vijay.jpg" alt="Vijay Varma" class="rounded-circle me-3 index_nine_section_avatar">
+                                    <!-- <img src="user_vijay.jpg" alt="Vijay Varma" class="rounded-circle me-3 index_nine_section_avatar"> -->
                                     <div>
                                         <h6 class="fw-bold mb-0 index_nine_section_user_name">Vijay Varma</h6>
                                         <small class="text-muted">Rajahmundry</small>

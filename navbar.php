@@ -23,7 +23,7 @@ function is_active_page($page, $currentPage) {
 }
 ?>
 
-    <section class="index_section_hero_wrapper">
+    <section class="index_section_hero_wrapper" style="padding:15px 10px;">
 
         <!-- Top Announcement Bar -->
         <div class="index_section_top_bar d-none d-lg-block">

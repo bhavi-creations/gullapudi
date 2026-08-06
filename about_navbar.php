@@ -27,19 +27,21 @@
     <section class="">
 
         <!-- Top Announcement Bar -->
-        <div class="index_section_top_bar d-none d-lg-block">
+        <div class="index_section_top_bar d-none d-lg-block " style="padding:15px 10px;">
             <div class="container-fluid d-flex justify-content-between align-items-center">
                 <div class="index_section_top_announcements d-flex gap-4">
                     <span><i class="far fa-user text-warning me-1"></i> Expert Guidance</span> &nbsp;&nbsp;|&nbsp;&nbsp;
                     <span><i class="fas fa-shipping-fast text-warning me-1"></i> Timely Delivery</span>
                 </div>
                 <div class="index_section_top_contact d-flex align-items-center gap-3">
-                    <span><i class="fa-solid fa-phone me-1"></i> Call Us: +91 90594 58789</span>
+                                        <span>                                <img src="./assets/img/email_1.png" alt="Email Us" class="img-fluid" style="width: 25px;"> Email: info@gullapudiglass.com</span>
+
+                    <!-- <span><i class="fa-solid fa-phone me-1"></i> Call Us: +91 90594 58789</span> -->
                     <div class="index_section_social_icons d-flex gap-2 ms-2">
-                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f text-warning"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram text-warning"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter text-warning"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in text-warning"></i></a>
                     </div>
                 </div>
             </div>

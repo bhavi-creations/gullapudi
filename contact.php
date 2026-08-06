@@ -229,21 +229,21 @@
     <div class="row g-4 align-items-stretch">
       
       <!-- Left Column: Showroom Cards (Kakinada, Visakhapatnam, Vijayawada) -->
-      <div class="col-12 col-lg-7">
+      <div class="col-12 col-lg-3">
         <div class="row g-3">
           
           <!-- Card 1: Kakinada -->
-          <div class="col-12 col-md-4">
+          <div class="col-12 ">
             <div class="contact_third_section_card bg-white rounded-4 overflow-hidden h-100 shadow-sm border">
               <div class="contact_third_section_img_box position-relative">
-                <img src="showroom_kakinada.jpg" alt="Kakinada Showroom" class="w-100 object-fit-cover">
+                <img src="./assets/img/gullapudi.png" alt="Kakinada Showroom" class="img-fluid">
                 <div class="contact_third_section_badge_icon rounded-circle d-flex align-items-center justify-content-center shadow-sm">
                   <i class="fas fa-map-marker-alt"></i>
                 </div>
               </div>
               <div class="contact_third_section_card_body p-3">
                 <h6 class="contact_third_section_card_title fw-bold mb-0">Kakinada</h6>
-                <span class="contact_third_section_card_subtitle d-block text-dark fw-bold mb-2">(Head Office)</span>
+                <!-- <span class="contact_third_section_card_subtitle d-block text-dark fw-bold mb-2">(Head Office)</span> -->
                 <p class="contact_third_section_address text-muted mb-3">
                   Door No. 2-7-9/1, Near RTC Complex, Main Road, Kakinada - 533001, Andhra Pradesh, India.
                 </p>
@@ -256,7 +256,7 @@
           </div>
 
           <!-- Card 2: Visakhapatnam -->
-          <div class="col-12 col-md-4">
+          <!-- <div class="col-12 col-md-4">
             <div class="contact_third_section_card bg-white rounded-4 overflow-hidden h-100 shadow-sm border">
               <div class="contact_third_section_img_box position-relative">
                 <img src="showroom_vizag.jpg" alt="Visakhapatnam Showroom" class="w-100 object-fit-cover">
@@ -276,10 +276,10 @@
                 </div>
               </div>
             </div>
-          </div>
+          </div> -->
 
           <!-- Card 3: Vijayawada -->
-          <div class="col-12 col-md-4">
+          <!-- <div class="col-12 col-md-4">
             <div class="contact_third_section_card bg-white rounded-4 overflow-hidden h-100 shadow-sm border">
               <div class="contact_third_section_img_box position-relative">
                 <img src="showroom_vijayawada.jpg" alt="Vijayawada Showroom" class="w-100 object-fit-cover">
@@ -299,21 +299,15 @@
                 </div>
               </div>
             </div>
-          </div>
+          </div> -->
 
         </div>
       </div>
 
       <!-- Right Column: Interactive Google Map -->
-      <div class="col-12 col-lg-5">
+      <div class="col-12 col-lg-8">
         <div class="contact_third_section_map_box rounded-4 overflow-hidden h-100 position-relative shadow-sm border">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1911481.5647039032!2d81.1!3d16.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3821a420000001%3A0x89e0b1f3c30a9e!2sAndhra%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000" 
-            class="w-100 h-100 border-0" 
-            allowfullscreen="" 
-            loading="lazy" 
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3816.541904071874!2d82.231996!3d16.947874400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3827e14e85c86f%3A0xe4eef40b4f89d304!2sGullapudi%20Glass%20%26%20Plywood%20Centre!5e0!3m2!1sen!2sin!4v1785990410985!5m2!1sen!2sin" width="900" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
       </div>
 

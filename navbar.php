@@ -30,16 +30,17 @@ function is_active_page($page, $currentPage) {
             <div class="container-fluid d-flex justify-content-between align-items-center">
                 <div class="index_section_top_announcements d-flex gap-4">
 
-                    <span><i class="fa-regular fa-star text-warning me-1"></i> Expert Guidance</span>
-                    <span>  <img src="./assets/img/" alt=""> </i> Timely Delivery</span>
+                    <span><i class="far fa-user text-warning me-1"></i> &nbsp; Expert Guidance</span> &nbsp;&nbsp;|&nbsp;&nbsp;
+                    <span>  <i class="fas fa-shipping-fast text-warning me-1"></i> Timely Delivery</span>
                 </div>
                 <div class="index_section_top_contact d-flex align-items-center gap-3">
-                    <span><i class="fa-solid fa-phone me-1"></i> Call Us: +91 90594 58789</span>
+
+                    <span>                                <img src="./assets/img/email_1.png" alt="Email Us" class="img-fluid" style="width: 25px;"> Email: info@gullapudiglass.com</span>
                     <div class="index_section_social_icons d-flex gap-2 ms-2">
-                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f text-warning "></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram text-warning "></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter text-warning "></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in text-warning "></i></a>
                     </div>
                 </div>
             </div>
@@ -84,7 +85,7 @@ function is_active_page($page, $currentPage) {
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('brands.php', $currentPage); ?>" href="brands.php">Brands</a></li>
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('project.php', $currentPage); ?>" href="project.php">Projects</a></li>
                             <!-- <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li> -->
-                            <li class="nav-item"><a class="nav-link <?php echo is_active_page('blogs.php', $currentPage); ?>" href="blogs.php">Blogs</a></li>
+                            <!-- <li class="nav-item"><a class="nav-link <?php echo is_active_page('blogs.php', $currentPage); ?>" href="blogs.php">Blogs</a></li> -->
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('contact.php', $currentPage); ?>" href="contact.php">Contact</a></li>
                         </ul>
 

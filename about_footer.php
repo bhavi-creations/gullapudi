@@ -34,7 +34,7 @@
                     <li><a href="brands.php">Brands</a></li>
                     <li><a href="project.php">Projects</a></li>
                     <!-- <li><a href="#">Gallery</a></li> -->
-                    <li><a href="blogs.php">Blogs</a></li>
+                    <!-- <li><a href="blogs.php">Blogs</a></li> -->
                     <li><a href="contact.php">Contact Us</a></li>
                 </ul>
             </div>
@@ -76,13 +76,14 @@
                         <span>Temple St, opposite Canara Bank, Kakinada, Andhra Pradesh 533001</span>
                     </div>
 
+                    <!-- <i class=""></i> -->
                     <div class="d-flex align-items-center gap-2">
-                        <i class="fas fa-phone-alt about_footer_section_contact_icon"></i>
+                        <i class="fa-solid fa-phone me-1 about_footer_section_contact_icon"></i>
                         <span>+91 90364 56788</span>
                     </div>
 
                     <div class="d-flex align-items-center gap-2">
-                        <i class="fas fa-phone-alt about_footer_section_contact_icon"></i>
+                        <i class="fa-solid fa-phone me-1 about_footer_section_contact_icon"></i>
                         <span>+91 82474 12345</span>
                     </div>
 

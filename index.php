@@ -926,14 +926,15 @@ $latestBlogResult = $conn->query($latestBlogSql);
                                         <!-- <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon"> -->
                                     </div>
                                     <p class="index_nine_section_text text-muted mb-4">
-                                        Excellent collection and quality products. Staff is very cooperative and helped us choose the best materials for our home.
-                                    </p>
+All items at one shop...
+Complete Housekeeping materials All BRANDS Available,
+Washing materials, Floor Cleaning Materials, Room Fresheners, washroom Freshners etc Materials Available                                    </p>
                                 </div>
                                 <div class="d-flex align-items-center">
                                     <!-- <img src="user_ramesh.jpg" alt="Ramesh Kumar" class="rounded-circle me-3 index_nine_section_avatar"> -->
                                     <div>
-                                        <h6 class="fw-bold mb-0 index_nine_section_user_name">Ramesh Kumar</h6>
-                                        <small class="text-muted">Kakinada</small>
+                                        <h6 class="fw-bold mb-0 index_nine_section_user_name">Veeresh Prasad Tiruvuri</h6>
+                                        <small class="text-muted">Local Guide</small>
                                     </div>
                                 </div>
                             </div>
@@ -948,14 +949,13 @@ $latestBlogResult = $conn->query($latestBlogSql);
                                         <!-- <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon"> -->
                                     </div>
                                     <p class="index_nine_section_text text-muted mb-4">
-                                        Very good experience! Wide range of products and best prices. Installation team was also professional.
-                                    </p>
+Sanitary,plumbing,lockers plywood you can find everything here nice hospitality and reasonable prices                                    </p>
                                 </div>
                                 <div class="d-flex align-items-center">
                                     <!-- <img src="user_sneha.jpg" alt="Sneha Priya" class="rounded-circle me-3 index_nine_section_avatar"> -->
                                     <div>
-                                        <h6 class="fw-bold mb-0 index_nine_section_user_name">Sneha Priya</h6>
-                                        <small class="text-muted">Interior Designer</small>
+                                        <h6 class="fw-bold mb-0 index_nine_section_user_name">venkat</h6>
+                                        <small class="text-muted">Local Guide</small>
                                     </div>
                                 </div>
                             </div>
@@ -970,14 +970,13 @@ $latestBlogResult = $conn->query($latestBlogSql);
                                         <!-- <img src="google_logo.png" alt="Google" class="index_nine_section_google_icon"> -->
                                     </div>
                                     <p class="index_nine_section_text text-muted mb-4">
-                                        One step solution for all interior materials. Highly recommended for quality and service.
-                                    </p>
+Wide variety of models are available here. They maintain good collection of handles, plywood, laminates, verniers , hinges, and many more.                                    </p>
                                 </div>
                                 <div class="d-flex align-items-center">
                                     <!-- <img src="user_vijay.jpg" alt="Vijay Varma" class="rounded-circle me-3 index_nine_section_avatar"> -->
                                     <div>
-                                        <h6 class="fw-bold mb-0 index_nine_section_user_name">Vijay Varma</h6>
-                                        <small class="text-muted">Rajahmundry</small>
+                                        <h6 class="fw-bold mb-0 index_nine_section_user_name">tarak</h6>
+                                        <small class="text-muted">Local Guide</small>
                                     </div>
                                 </div>
                             </div>
@@ -995,14 +994,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
 
 
 <!-- Tenth Section: Blog & CTA Banner -->
-<section class="index_ten_section py-5">
+<!-- <section class="index_ten_section py-5">
     <div class="container">
         <div class="row g-4 align-items-stretch">
 
-            <!-- Left Side: Blog Articles Section -->
-            <div class="col-12 col-xl-7 d-flex flex-column justify-content-between">
+           
+             <div class="col-12 col-xl-7 d-flex flex-column justify-content-between">
 
-                <!-- Header Section -->
+               
                 <div class="d-flex justify-content-between align-items-end mb-3">
                     <div>
                         <span class="index_ten_section_subtitle text-uppercase fw-semibold">FROM OUR BLOG</span>
@@ -1013,7 +1012,7 @@ $latestBlogResult = $conn->query($latestBlogSql);
                     </a>
                 </div>
 
-                <!-- Blog Cards Grid -->
+               
                 <div class="row g-3">
                     <?php if ($latestBlogResult && $latestBlogResult->num_rows > 0): ?>
                         <?php while ($blog = $latestBlogResult->fetch_assoc()): ?>
@@ -1056,9 +1055,9 @@ $latestBlogResult = $conn->query($latestBlogSql);
                     <?php endif; ?>
 
                 </div>
-            </div>
+            </div> 
 
-            <!-- Right Side: Planning Interior CTA Banner -->
+           
             <div class="col-12 col-xl-5">
                 <div class="index_ten_section_cta_banner rounded-4 p-4 p-md-5 h-100 position-relative overflow-hidden d-flex flex-column justify-content-center">
 
@@ -1078,14 +1077,14 @@ $latestBlogResult = $conn->query($latestBlogSql);
                         </div>
                     </div>
 
-                    <!-- Plant Image Background Overlay -->
+                  
                     <img src="plant_bg.png" alt="Plant Decoration" class="index_ten_section_plant_img position-absolute">
                 </div>
             </div>
 
         </div>
     </div>
-</section>
+</section> -->
 
 <!-- Eleventh Section: Store Info Bar & Map -->
 <section class="index_eleven_section pb-5">

@@ -30,9 +30,8 @@
         <div class="index_section_top_bar d-none d-lg-block">
             <div class="container-fluid d-flex justify-content-between align-items-center">
                 <div class="index_section_top_announcements d-flex gap-4">
-
-                    <span><i class="fa-regular fa-star text-warning me-1"></i> Expert Guidance</span>
-                    <span><i class="fa-regular fa-star text-warning me-1"></i> Timely Delivery</span>
+                    <span><i class="far fa-user text-warning me-1"></i> Expert Guidance</span> &nbsp;&nbsp;|&nbsp;&nbsp;
+                    <span><i class="fas fa-shipping-fast text-warning me-1"></i> Timely Delivery</span>
                 </div>
                 <div class="index_section_top_contact d-flex align-items-center gap-3">
                     <span><i class="fa-solid fa-phone me-1"></i> Call Us: +91 90594 58789</span>
@@ -113,9 +112,9 @@
                         <!-- <li class="nav-item">
                             <a class="nav-link about_navbar_section_link fw-bold text-dark" href="#">Gallery</a>
                         </li> -->
-                        <li class="nav-item">
+                        <!-- <li class="nav-item">
                             <a class="nav-link about_navbar_section_link fw-bold text-dark <?php echo is_active_about_page('blogs.php', $currentPage); ?>" href="blogs.php">Blogs</a>
-                        </li>
+                        </li> -->
                         <li class="nav-item">
                             <a class="nav-link about_navbar_section_link fw-bold text-dark <?php echo is_active_about_page('contact.php', $currentPage); ?>" href="contact.php">Contact Us</a>
                         </li>

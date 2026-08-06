@@ -400,12 +400,13 @@
         <div class="col-12 col-sm-6 col-lg-3 about_sixth_section_col">
           <div class="d-flex align-items-start">
             <div class="about_sixth_section_icon me-3">
-              <i class="fas fa-phone-alt"></i>
+              <!-- <i class="fas fa-phone-alt"></i> -->
+              <i class="fa-solid fa-phone me-1"></i>
             </div>
             <div>
               <h6 class="about_sixth_section_label text-uppercase fw-bold mb-1">Call Us</h6>
               <p class="about_sixth_section_text text-muted mb-0">
-                +91 90364 56798<br>
+                +91 90364 56788<br>
                 +91 82474 12345
               </p>
             </div>

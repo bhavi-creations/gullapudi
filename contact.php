@@ -9,7 +9,7 @@
             <div class="col-12 col-md-8 col-lg-6 py-5">
 
                 <!-- Subtitle -->
-                <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">ABOUT US</span>
+                <span class="about_first_section_subtitle text-uppercase fw-semibold mb-2 d-block">Contact</span>
 
                 <!-- Main Heading -->
                 <h1 class="about_first_section_title text-white fw-bold mb-3">

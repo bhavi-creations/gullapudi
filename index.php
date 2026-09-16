@@ -883,12 +883,12 @@ $latestBlogResult = $conn->query($latestBlogSql);
         </div>
 
         <!-- Carousel Controls (Side Arrows) -->
-        <button class="index_nine_section_nav_btn index_nine_section_prev_btn carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <!-- <button class="index_nine_section_nav_btn index_nine_section_prev_btn carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
             <span>&larr;</span>
         </button>
         <button class="index_nine_section_nav_btn index_nine_section_next_btn carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
             <span>&rarr;</span>
-        </button>
+        </button> -->
 
         <!-- Testimonials Slider Wrapper -->
         <div id="testimonialCarousel" class="carousel slide" data-bs-ride="false" data-bs-interval="false">

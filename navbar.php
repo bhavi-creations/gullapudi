@@ -63,11 +63,12 @@ function is_active_page($page, $currentPage) {
             <nav class="index_section_navbar navbar navbar-expand-lg navbar-light">
                 <div class="container-fluid px-4">
                     <a class="navbar-brand index_section_brand d-flex align-items-center gap-2" href="#">
-                        <div class="index_section_logo_icon">G</div>
+                        <!-- <div class="index_section_logo_icon">G</div>
                         <div class="index_section_brand_text">
                             <span class="index_section_brand_title">GULLAPUDI</span>
                             <span class="index_section_brand_subtitle">GLASS & PLYWOOD CENTRE</span>
-                        </div>
+                        </div> -->
+                        <img src="./assets/img/Gollapudi logo.png" alt="" style="width: 100px; height: 100px;">
                     </a>
 
                     <button class="navbar-toggler" type="button" aria-controls="indexNavbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -87,11 +88,14 @@ function is_active_page($page, $currentPage) {
                             <!-- <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li> -->
                             <!-- <li class="nav-item"><a class="nav-link <?php echo is_active_page('blogs.php', $currentPage); ?>" href="blogs.php">Blogs</a></li> -->
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('contact.php', $currentPage); ?>" href="contact.php">Contact</a></li>
+                            <!-- <li class="nav-item"><a class="nav-link <?php echo is_active_page('https://login.gullapudiglassandplywoodcenter.com/', $currentPage); ?>" href="https://login.gullapudiglassandplywoodcenter.com/">Log in </a></li> -->
+
+                            
                         </ul>
 
                         <div class="d-flex align-items-center gap-3">
                             <!-- <button class="index_section_search_btn"><i class="fa-solid fa-magnifying-glass"></i></button> -->
-                            <a href="tel:9036456788" class="index_section_quote_btn">9036456788</a>
+                            <a href="https://login.gullapudiglassandplywoodcenter.com/" class="index_section_quote_btn">Admin log in</a>
                             <a href="https://wa.me/919036456788" class="index_section_whatsapp_btn"><i class="fa-brands fa-whatsapp"></i></a>
                         </div>
                     </div>

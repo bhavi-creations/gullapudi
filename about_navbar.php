@@ -34,7 +34,7 @@
                     <span><i class="fas fa-shipping-fast text-warning me-1"></i> Timely Delivery</span>
                 </div>
                 <div class="index_section_top_contact d-flex align-items-center gap-3">
-                                        <span>                                <img src="./assets/img/email_1.png" alt="Email Us" class="img-fluid" style="width: 25px;"> Email: info@gullapudiglass.com</span>
+                    <span> <img src="./assets/img/email_1.png" alt="Email Us" class="img-fluid" style="width: 25px;"> Email: info@gullapudiglass.com</span>
 
                     <!-- <span><i class="fa-solid fa-phone me-1"></i> Call Us: +91 90594 58789</span> -->
                     <div class="index_section_social_icons d-flex gap-2 ms-2">
@@ -66,11 +66,12 @@
 
                 <!-- Logo Area -->
                 <a class="navbar-brand index_section_brand d-flex align-items-center gap-2" href="#">
-                    <div class="index_section_logo_icon">G</div>
+                    <!-- <div class="index_section_logo_icon">G</div>
                     <div class="index_section_brand_text">
                         <span class="index_section_brand_title">GULLAPUDI</span>
                         <span class="index_section_brand_subtitle">GLASS & PLYWOOD CENTRE</span>
-                    </div>
+                    </div> -->
+                    <img src="./assets/img/Gollapudi logo.png" alt="" style="width: 100px; height: 100px;">
                 </a>
 
                 <!-- Mobile Toggle Button -->
@@ -139,12 +140,12 @@
                         </a> -->
 
 
-                        <a href="tel:9036456788" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
-    <span>90364 56788</span>
-    <span class="about_navbar_section_btn_icon rounded-circle d-flex align-items-center justify-content-center">
-        <i class="fas fa-arrow-right"></i>
-    </span>
-</a>
+                        <a href="https://login.gullapudiglassandplywoodcenter.com/" target="_blank" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
+                            <span>Admin Login </span>
+                            <span class="about_navbar_section_btn_icon rounded-circle d-flex align-items-center justify-content-center">
+                                <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </a>
 
                         <!-- WhatsApp Icon Button -->
                         <!-- <a href="https://wa.me/919036456788" target="_blank" class="about_navbar_section_whatsapp_btn text-decoration-none d-flex align-items-center justify-content-center" aria-label="WhatsApp">

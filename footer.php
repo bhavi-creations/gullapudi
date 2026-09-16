@@ -8,7 +8,8 @@
                 <div class="footer_about">
                     <!-- Logo -->
                     <div class="footer_logo_wrapper mb-3">
-                        <img src="gullapudi_logo.png" alt="Gullapudi Glass & Plywood Centre" class="img-fluid footer_logo">
+                        <!-- <img src="gullapudi_logo.png" alt="Gullapudi Glass & Plywood Centre" class="img-fluid footer_logo"> -->
+                         <img src="./assets/img/Gollapudi_footer.jpeg" alt="" style="width: 200px; height: 200px;">
                     </div>
 
                     <!-- Tagline -->
@@ -57,14 +58,14 @@
                 <div class="footer_links_box">
                     <h6 class="footer_title text-uppercase fw-semibold mb-3">PRODUCTS</h6>
                     <ul class="footer_links list-unstyled mb-0">
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Plywood</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Laminates</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Glass</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">ACP Sheets</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Hardware</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Doors</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Modular Kitchen</a></li>
-                        <li class="mb-0"><a href="#" class="text-decoration-none">Wardrobes</a></li>
+                        <li class="mb-2"><a href="ply-wood.php" class="text-decoration-none">Plywood</a></li>
+                        <li class="mb-2"><a href="designer-laminates.php" class="text-decoration-none">Laminates</a></li>
+                        <li class="mb-2"><a href="designer-glass.php" class="text-decoration-none">Glass</a></li>
+                        <li class="mb-2"><a href="acp-sheets.php" class="text-decoration-none">ACP Sheets</a></li>
+                        <li class="mb-2"><a href="premium-hardware.php" class="text-decoration-none">Hardware</a></li>
+                        <li class="mb-2"><a href="flush-doors.php" class="text-decoration-none">Doors</a></li>
+                        <li class="mb-2"><a href="modular-kitchens.php" class="text-decoration-none">Modular Kitchen</a></li>
+                        <li class="mb-0"><a href="wardrobe-solutions.php" class="text-decoration-none">Wardrobes</a></li>
                     </ul>
                 </div>
             </div>
@@ -74,14 +75,14 @@
                 <div class="footer_links_box">
                     <h6 class="footer_title text-uppercase fw-semibold mb-3">BRANDS</h6>
                     <ul class="footer_links list-unstyled mb-0">
-                        <li class="mb-2"><a href="#" class="text-decoration-none">CenturyPly</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Greenply</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Merino</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Greenlam</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">AIS Glass</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Hafele</a></li>
-                        <li class="mb-2"><a href="#" class="text-decoration-none">Ebco</a></li>
-                        <li class="mb-0"><a href="#" class="text-decoration-none">Godrej</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">CenturyPly</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">Greenply</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">Merino</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">Greenlam</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">AIS Glass</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">Hafele</a></li>
+                        <li class="mb-2"><a href="brands.php" class="text-decoration-none">Ebco</a></li>
+                        <li class="mb-0"><a href="brands.php" class="text-decoration-none">Godrej</a></li>
                     </ul>
                 </div>
             </div>

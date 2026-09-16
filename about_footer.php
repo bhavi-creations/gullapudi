@@ -10,7 +10,8 @@
             <!-- Column 1: Logo & About Info -->
             <div class="col-lg-3 col-md-6 pe-lg-4 about_footer_section_brand_col">
                 <div class="about_footer_section_logo_wrapper mb-3">
-                    <img src="logo-white.png" alt="Gullapudi Glass & Plywood Centre" class="about_footer_section_logo img-fluid">
+                    <!-- <img src="logo-white.png" alt="Gullapudi Glass & Plywood Centre" class="about_footer_section_logo img-fluid"> -->
+                     <img src="./assets/img/Gollapudi_footer.jpeg" alt="" style="width: 200px; height: 200px;" class="img-fluid">
                 </div>
                 <p class="about_footer_section_desc text-light opacity-75 small lh-base mb-4">
                     Your trusted partner for premium glass, plywood, laminates and interior solutions.
@@ -58,11 +59,19 @@
             <div class="col-lg-2 col-md-6">
                 <h6 class="about_footer_section_title fw-bold text-uppercase mb-3">Help & Support</h6>
                 <ul class="list-unstyled about_footer_section_links mb-0">
-                    <li><a href="faq.php">FAQs</a></li>
-                    <!-- <li><a href="#">Delivery Info</a></li> -->
-                    <!-- <li><a href="#">Return Policy</a></li> -->
+                    <!-- <li><a href="faq.php">FAQs</a></li>
+                    
                     <li><a href="terms.php">Terms & Conditions</a></li>
-                    <li><a href="privacy.php">Privacy Policy</a></li>
+                    <li><a href="privacy.php">Privacy Policy</a></li> -->
+
+                    <li ><a href="brands.php" class="text-decoration-none">CenturyPly</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">Greenply</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">Merino</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">Greenlam</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">AIS Glass</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">Hafele</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">Ebco</a></li>
+                        <li ><a href="brands.php" class="text-decoration-none">Godrej</a></li>
                 </ul>
             </div>
 

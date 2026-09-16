@@ -4,7 +4,8 @@ $latestBlogSql = "SELECT id, slug, title, main_content, main_image, video, creat
 $latestBlogResult = $conn->query($latestBlogSql);
 ?>
 
-<?php include 'navbar.php'; ?>
+
+<?php include  'about_navbar.php'; ?>
 
 
 <!-- Main Hero Content Body -->
@@ -899,21 +900,21 @@ $latestBlogResult = $conn->query($latestBlogSql);
 
                         <!-- Video Review Card -->
                         <div class="col-12 col-md-6 col-lg-3">
-                            <div class="index_nine_section_video_card position-relative rounded-4 overflow-hidden h-100">
-                                <img src="What Our Customers Say" class="w-100 h-100 object-fit-cover" alt="Customer Video Review">
-                                <div class="index_nine_section_video_overlay p-3 d-flex flex-column justify-content-between">
+                            <div class="index_nine_section_video_card position-relative rounded-4 overflow-hidden h-100" style="border: 2px solid black;">
+                                <img src="./assets/img/Gollapudi_footer.jpeg" class="w-100 h-100 object-fit-cover" alt="Customer Video Review">
+                                <!-- <div class="index_nine_section_video_overlay p-3 d-flex flex-column justify-content-between">
                                     <div>
                                         <h5 class="text-white fw-bold mb-0">Customer</h5>
                                         <h5 class="text-white fw-bold">Video Review</h5>
                                     </div>
-                                    <!-- Play Button -->
+                                  
                                     <div class="index_nine_section_play_btn align-self-center my-auto">
                                         <span class="play_icon">&#9658;</span>
                                     </div>
                                     <div class="index_nine_section_video_badge align-self-start rounded-pill px-2 py-1">
                                         <small class="text-white">▶ 01:24</small>
                                     </div>
-                                </div>
+                                </div> -->
                             </div>
                         </div>
 
@@ -1186,4 +1187,4 @@ Wide variety of models are available here. They maintain good collection of hand
 
 </section>
 
-<?php include 'footer.php'; ?>
+<?php include  'about_footer.php'; ?>

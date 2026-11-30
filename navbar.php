@@ -88,14 +88,14 @@ function is_active_page($page, $currentPage) {
                             <!-- <li class="nav-item"><a class="nav-link" href="#">Gallery</a></li> -->
                             <!-- <li class="nav-item"><a class="nav-link <?php echo is_active_page('blogs.php', $currentPage); ?>" href="blogs.php">Blogs</a></li> -->
                             <li class="nav-item"><a class="nav-link <?php echo is_active_page('contact.php', $currentPage); ?>" href="contact.php">Contact</a></li>
-                            <!-- <li class="nav-item"><a class="nav-link <?php echo is_active_page('https://login.gullapudiglassandplywoodcenter.com/', $currentPage); ?>" href="https://login.gullapudiglassandplywoodcenter.com/">Log in </a></li> -->
+                            <!-- <li class="nav-item"><a class="nav-link <?php echo is_active_page('https://gullapudiglassandplywoodcenter.com/software/dashboard.php', $currentPage); ?>" href="https://gullapudiglassandplywoodcenter.com/software/dashboard.php">Log in </a></li> -->
 
                             
                         </ul>
 
                         <div class="d-flex align-items-center gap-3">
                             <!-- <button class="index_section_search_btn"><i class="fa-solid fa-magnifying-glass"></i></button> -->
-                            <a href="https://login.gullapudiglassandplywoodcenter.com/" class="index_section_quote_btn">Admin log in</a>
+                            <a href="https://gullapudiglassandplywoodcenter.com/software/dashboard.php" class="index_section_quote_btn">Admin log in</a>
                             <a href="https://wa.me/919036456788" class="index_section_whatsapp_btn"><i class="fa-brands fa-whatsapp"></i></a>
                         </div>
                     </div>

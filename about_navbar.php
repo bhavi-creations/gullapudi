@@ -140,7 +140,7 @@
                         </a> -->
 
 
-                        <a href="https://login.gullapudiglassandplywoodcenter.com/" target="_blank" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
+                        <a href="https://gullapudiglassandplywoodcenter.com/software/dashboard.php" target="_blank" class="btn about_navbar_section_quote_btn rounded-3 fw-bold d-inline-flex align-items-center gap-2 px-3 py-2 text-white">
                             <span>Admin Login </span>
                             <span class="about_navbar_section_btn_icon rounded-circle d-flex align-items-center justify-content-center">
                                 <i class="fas fa-arrow-right"></i>
